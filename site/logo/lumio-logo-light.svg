@@ -1,0 +1,29 @@
+<svg width="352" height="96" viewBox="0 0 176 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>LUMIO — AI Orchestration &amp; Agentic Workflow Studio</title>
+  <defs>
+    <linearGradient id="lumio-iso-grad-light" x1="8" y1="6" x2="39" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C5CFF"/>
+      <stop offset="55%" stop-color="#4F8DFF"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="lumio-orb-grad-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(29 14.5) rotate(45) scale(9.5)">
+      <stop offset="0%" stop-color="#E0F7FA"/>
+      <stop offset="45%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#7C5CFF"/>
+    </radialGradient>
+  </defs>
+  <!-- LUMIO Architectural Isotype -->
+  <g>
+    <path d="M8 11L13 6H16.5V31.5L8 40V11Z" fill="url(#lumio-iso-grad-light)"/>
+    <path d="M11 42L19.5 33.5H39V37L34 42H11Z" fill="url(#lumio-iso-grad-light)"/>
+    <circle cx="30.5" cy="16.5" r="5.5" fill="url(#lumio-orb-grad-light)"/>
+  </g>
+  <!-- LUMIO Geometric Wordmark (Light Mode) -->
+  <g transform="translate(56, 0)" fill="#0B0E17">
+    <path d="M0 13H3.4V31.6H14.6V35H0V13Z"/>
+    <path d="M21.6 13H25V26.3A5.3 5.5 0 0 0 35.6 26.3V13H39V26.3A8.7 8.9 0 0 1 21.6 26.3V13Z"/>
+    <path d="M47.4 13H51.2L58.6 25L66 13H69.8V35H66.4V19.2L59.9 29.6H57.3L50.8 19.2V35H47.4V13Z"/>
+    <path d="M78.2 13H81.6V35H78.2V13Z"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M100.8 12.8C94.6144 12.8 89.6 17.8144 89.6 24C89.6 30.1856 94.6144 35.2 100.8 35.2C106.9856 35.2 112 30.1856 112 24C112 17.8144 106.9856 12.8 100.8 12.8ZM100.8 16.1C105.163 16.1 108.7 19.637 108.7 24C108.7 28.363 105.163 31.9 100.8 31.9C96.437 31.9 92.9 28.363 92.9 24C92.9 19.637 96.437 16.1 100.8 16.1Z"/>
+  </g>
+</svg>
