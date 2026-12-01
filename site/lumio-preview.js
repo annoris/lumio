@@ -32,14 +32,14 @@
       'nav.how': 'Cómo Funciona',
       'nav.capabilities': 'Capacidades',
       'nav.architecture': 'Arquitectura',
-      'nav.cta': 'Explorar Estudio',
+      'nav.cta': 'Abrir Studio',
       'hero.eyebrow': 'LUMIO AI STUDIO · OPEN-SOURCE LLMOps & AGENTIC WORKFLOWS',
       'hero.line1': 'Ilumina tus operaciones con',
       'hero.line2': 'agentes y flujos de IA',
       'hero.line3': 'listos para producción.',
       'hero.subtitle':
         'Diseña flujos visuales, conecta bases de conocimiento RAG con citas verificables y despliega agentes autónomos conectados a cualquier modelo LLM, sin fricción ni vendor lock-in.',
-      'hero.ctaPrimary': 'Ver Módulos en Vivo',
+      'hero.ctaPrimary': 'Abrir Studio',
       'hero.ctaSecondary': 'Simular Pipeline',
       'metrics.m1': 'Módulos Integrados',
       'metrics.m2': 'Modelos LLM Compatibles',
@@ -102,28 +102,76 @@
       'cta.title': 'Construye tu primer agente de IA en producción hoy mismo.',
       'cta.desc':
         'Únete a los equipos de ingeniería y negocios que orquestan automatizaciones inteligentes con claridad, velocidad y control absoluto.',
-      'cta.primary': 'Lanzar Lumio Studio',
+      'cta.primary': 'Abrir Studio',
       'cta.secondary': 'Probar Simulador',
       'footer.tagline':
         'Plataforma open-source de orquestación de IA, agentes autónomos y flujos RAG de grado empresarial.',
       'footer.col1': 'Plataforma',
       'footer.col2': 'Ingeniería',
       'footer.rights': 'Todos los derechos reservados.',
-      'footer.status': 'Todos los sistemas operativos'
+      'footer.status': 'Todos los sistemas operativos',
+      'studio.nav.overview': 'Apps & Overview',
+      'studio.nav.workflow': 'Workflow Canvas',
+      'studio.nav.chatflow': 'Chatflow Sandbox',
+      'studio.nav.knowledge': 'Knowledge RAG',
+      'studio.nav.logs': 'LLMOps Logs',
+      'studio.status': 'Self-Hosted Demo · Ready',
+      'studio.backLanding': 'Volver a Landing',
+      'studio.kpi.apps': 'Apps Activas',
+      'studio.kpi.runs': 'Ejecuciones (24h)',
+      'studio.kpi.latency': 'Latencia Promedio',
+      'studio.kpi.success': 'Tasa de Éxito',
+      'studio.filter.all': 'Todos',
+      'studio.newApp': 'Nueva App',
+      'studio.wf.sub': 'Haz clic en cualquier nodo para editar su modelo, temperatura y prompt en vivo.',
+      'studio.wf.run': 'Ejecutar Flujo',
+      'studio.wf.running': 'Ejecutando...',
+      'studio.wf.outputTitle': 'RESULTADO JSON EN VIVO',
+      'studio.wf.inspector': 'INSPECTOR DE NODO',
+      'studio.wf.model': 'Modelo LLM',
+      'studio.wf.temp': 'Temperatura',
+      'studio.wf.prompt': 'System Prompt / Configuración',
+      'studio.wf.autosave': 'Cambios sincronizados automáticamente en el lienzo.',
+      'studio.chat.title': 'Chatflow & Agent Sandbox',
+      'studio.chat.sub': 'Prueba respuestas en tiempo real con citas verificables de tu base RAG y métricas de tokens.',
+      'studio.chat.p1': '¿Cuál es el SLA de respuesta para planes empresariales?',
+      'studio.chat.p2': 'Resume el proceso de calificación de leads en CRM',
+      'studio.chat.p3': '¿Cómo desplegar Lumio en Docker con modelos locales?',
+      'studio.chat.send': 'Enviar',
+      'studio.rag.title': 'Bases de Conocimiento (RAG)',
+      'studio.rag.sub': 'Índices vectoriales híbridos sincronizados y listos para citación exacta.',
+      'studio.rag.kb1': 'Guías técnicas, API REST, SDKs Node/Python y despliegue Docker.',
+      'studio.rag.kb2': 'Playbooks comerciales, manejo de objeciones, precios y propuestas B2B.',
+      'studio.rag.kb3': 'Acuerdos SLA, escalamiento de tickets, reembolsos y seguridad RBAC.',
+      'studio.rag.testTitle': 'Prueba de Recuperación Híbrida (Retrieval Test)',
+      'studio.rag.testBtn': 'Probar Búsqueda',
+      'studio.logs.title': 'LLMOps — Trazas de Ejecución en Vivo',
+      'studio.logs.sub': 'Cada ejecución en Workflow Canvas o Chatflow Sandbox se registra automáticamente aquí.',
+      'studio.logs.colTime': 'Timestamp',
+      'studio.logs.colApp': 'App',
+      'studio.logs.colModel': 'Modelo',
+      'studio.logs.colLatency': 'Latencia',
+      'studio.logs.colTokens': 'Tokens',
+      'studio.logs.colStatus': 'Estado',
+      'studio.modal.title': 'Crear Nueva App en Lumio',
+      'studio.modal.name': 'Nombre de la App',
+      'studio.modal.type': 'Tipo de Motor',
+      'studio.modal.desc': 'Descripción',
+      'studio.modal.submit': 'Crear y Abrir'
     },
     en: {
       'nav.modules': 'Modules',
       'nav.how': 'How It Works',
       'nav.capabilities': 'Capabilities',
       'nav.architecture': 'Architecture',
-      'nav.cta': 'Explore Studio',
+      'nav.cta': 'Launch Studio',
       'hero.eyebrow': 'LUMIO AI STUDIO · OPEN-SOURCE LLMOps & AGENTIC WORKFLOWS',
       'hero.line1': 'Illuminate your operations with',
       'hero.line2': 'production-ready AI',
       'hero.line3': 'agents and workflows.',
       'hero.subtitle':
         'Design visual workflows, connect verifiable RAG knowledge bases, and ship autonomous agents across any LLM model with zero vendor lock-in.',
-      'hero.ctaPrimary': 'Explore Live Modules',
+      'hero.ctaPrimary': 'Launch Studio',
       'hero.ctaSecondary': 'Run Pipeline Sim',
       'metrics.m1': 'Integrated Modules',
       'metrics.m2': 'Supported LLM Models',
@@ -186,14 +234,62 @@
       'cta.title': 'Ship your first production AI agent today.',
       'cta.desc':
         'Join engineering and operations teams orchestrating intelligent automation with clarity, speed, and absolute control.',
-      'cta.primary': 'Launch Lumio Studio',
+      'cta.primary': 'Launch Studio',
       'cta.secondary': 'Try Simulator',
       'footer.tagline':
         'Open-source AI orchestration platform for autonomous agents, visual workflows, and enterprise RAG.',
       'footer.col1': 'Platform',
       'footer.col2': 'Engineering',
       'footer.rights': 'All rights reserved.',
-      'footer.status': 'All systems operational'
+      'footer.status': 'All systems operational',
+      'studio.nav.overview': 'Apps & Overview',
+      'studio.nav.workflow': 'Workflow Canvas',
+      'studio.nav.chatflow': 'Chatflow Sandbox',
+      'studio.nav.knowledge': 'Knowledge RAG',
+      'studio.nav.logs': 'LLMOps Logs',
+      'studio.status': 'Self-Hosted Demo · Ready',
+      'studio.backLanding': 'Back to Landing',
+      'studio.kpi.apps': 'Active Apps',
+      'studio.kpi.runs': 'Executions (24h)',
+      'studio.kpi.latency': 'Avg Latency',
+      'studio.kpi.success': 'Success Rate',
+      'studio.filter.all': 'All',
+      'studio.newApp': 'New App',
+      'studio.wf.sub': 'Click any node to inspect and edit its model, temperature, and live prompt.',
+      'studio.wf.run': 'Run Flow',
+      'studio.wf.running': 'Running...',
+      'studio.wf.outputTitle': 'LIVE JSON OUTPUT',
+      'studio.wf.inspector': 'NODE INSPECTOR',
+      'studio.wf.model': 'LLM Model',
+      'studio.wf.temp': 'Temperature',
+      'studio.wf.prompt': 'System Prompt / Config',
+      'studio.wf.autosave': 'Changes synced automatically to canvas.',
+      'studio.chat.title': 'Chatflow & Agent Sandbox',
+      'studio.chat.sub': 'Test live responses with verifiable RAG citations, latency telemetry, and token counts.',
+      'studio.chat.p1': 'What is the response SLA for enterprise plans?',
+      'studio.chat.p2': 'Summarize the CRM lead qualification flow',
+      'studio.chat.p3': 'How do I deploy Lumio on Docker with local LLMs?',
+      'studio.chat.send': 'Send',
+      'studio.rag.title': 'Knowledge Bases (RAG)',
+      'studio.rag.sub': 'Synchronized hybrid vector indexes ready for verifiable source citations.',
+      'studio.rag.kb1': 'Technical guides, REST API, Node/Python SDKs, and Docker deployment.',
+      'studio.rag.kb2': 'Sales playbooks, objection handling, pricing, and B2B proposals.',
+      'studio.rag.kb3': 'SLA agreements, ticket escalation, refunds, and RBAC security.',
+      'studio.rag.testTitle': 'Hybrid Retrieval Test',
+      'studio.rag.testBtn': 'Test Retrieval',
+      'studio.logs.title': 'LLMOps — Live Execution Traces',
+      'studio.logs.sub': 'Every run from Workflow Canvas or Chatflow Sandbox is logged automatically here.',
+      'studio.logs.colTime': 'Timestamp',
+      'studio.logs.colApp': 'App',
+      'studio.logs.colModel': 'Model',
+      'studio.logs.colLatency': 'Latency',
+      'studio.logs.colTokens': 'Tokens',
+      'studio.logs.colStatus': 'Status',
+      'studio.modal.title': 'Create New Lumio App',
+      'studio.modal.name': 'App Name',
+      'studio.modal.type': 'Engine Type',
+      'studio.modal.desc': 'Description',
+      'studio.modal.submit': 'Create & Open'
     }
   };
 
@@ -391,15 +487,18 @@
 
   function initThemeToggle() {
     applyTheme(state.theme);
-    const btn = document.getElementById('theme-toggle');
-    if (btn) {
-      btn.addEventListener('click', function () {
-        applyTheme(state.theme === 'dark' ? 'light' : 'dark');
-      });
-    }
+    [document.getElementById('theme-toggle'), document.getElementById('studio-theme-toggle')].forEach(function (btn) {
+      if (btn) {
+        btn.addEventListener('click', function () {
+          applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+        });
+      }
+    });
   }
 
   /* ==================== 3. BILINGUAL ES / EN ENGINE ==================== */
+  let studioOnLangChange = null;
+
   function applyLanguage(lang) {
     state.lang = lang;
     document.documentElement.setAttribute('lang', lang);
@@ -415,6 +514,9 @@
 
     const langLabel = document.getElementById('lang-toggle-label');
     if (langLabel) langLabel.textContent = lang.toUpperCase();
+    document.querySelectorAll('.lang-sync-label').forEach(function (el) {
+      el.textContent = lang.toUpperCase();
+    });
 
     updateAutoplayLabel();
     renderModuleContent(state.activeModule, false);
@@ -426,16 +528,21 @@
       if (statusText) statusText.textContent = dict['pipeline.ready'];
       if (runLabel) runLabel.textContent = dict['pipeline.runBtn'];
     }
+
+    if (typeof studioOnLangChange === 'function') {
+      studioOnLangChange();
+    }
   }
 
   function initLanguageToggle() {
     applyLanguage(state.lang);
-    const btn = document.getElementById('lang-toggle');
-    if (btn) {
-      btn.addEventListener('click', function () {
-        applyLanguage(state.lang === 'es' ? 'en' : 'es');
-      });
-    }
+    [document.getElementById('lang-toggle'), document.getElementById('studio-lang-toggle')].forEach(function (btn) {
+      if (btn) {
+        btn.addEventListener('click', function () {
+          applyLanguage(state.lang === 'es' ? 'en' : 'es');
+        });
+      }
+    });
   }
 
   /* ==================== 4. SCROLL PROGRESS & STICKY NAVBAR & DRAWER ==================== */
@@ -1031,6 +1138,649 @@
     });
   }
 
+  /* ==================== 10. INTERACTIVE LUMIO STUDIO DASHBOARD ==================== */
+  function initStudioDashboard() {
+    const studioEl = document.getElementById('lumio-studio');
+    if (!studioEl) return;
+
+    const studioState = {
+      isOpen: false,
+      activeTab: 'overview',
+      activeFilter: 'all',
+      searchQuery: '',
+      runs24h: 14820,
+      selectedNode: 'trigger',
+      wfRunning: false,
+      activeAppName: 'Support Triage Workflow',
+      apps: [
+        {
+          id: 'app-1',
+          name: 'Support Triage Workflow',
+          type: 'Workflow',
+          model: 'GPT-4o',
+          runs: '4,920',
+          targetView: 'workflow',
+          es: 'Clasifica tickets entrantes, consulta SLA en RAG y asigna prioridad automáticamente en tu CRM.',
+          en: 'Classifies inbound tickets, queries SLA docs via RAG, and routes priority directly into your CRM.'
+        },
+        {
+          id: 'app-2',
+          name: 'Lead Qualification Chatflow',
+          type: 'Chatflow',
+          model: 'Claude 3.7 Sonnet',
+          runs: '3,640',
+          targetView: 'chatflow',
+          es: 'Califica prospectos 24/7 con memoria contextual, agenda reuniones y sincroniza oportunidades.',
+          en: 'Qualifies leads 24/7 with contextual memory, books appointments, and syncs pipeline opportunities.'
+        },
+        {
+          id: 'app-3',
+          name: 'Autonomous Ops Agent',
+          type: 'Agent',
+          model: 'Claude 3.7 Sonnet',
+          runs: '2,180',
+          targetView: 'chatflow',
+          es: 'Agente autónomo con herramientas en sandbox Go/Python para auditorías y reportes ejecutivos.',
+          en: 'Autonomous agent equipped with Go/Python sandbox tools for audits and executive reporting.'
+        },
+        {
+          id: 'app-4',
+          name: 'Enterprise RAG Copilot',
+          type: 'RAG',
+          model: 'Llama 3.3 70B',
+          runs: '1,910',
+          targetView: 'knowledge',
+          es: 'Asistente interno sobre manuales, contratos y políticas con citas exactas por página.',
+          en: 'Internal copilot grounded in manuals, contracts, and policies with exact page-level citations.'
+        },
+        {
+          id: 'app-5',
+          name: 'Invoice & Contract Extractor',
+          type: 'Workflow',
+          model: 'GPT-4o',
+          runs: '1,340',
+          targetView: 'workflow',
+          es: 'Extrae campos estructurados JSON de PDFs comerciales y valida totales antes de enviar al ERP.',
+          en: 'Extracts typed JSON fields from commercial PDFs and validates totals before pushing to ERP.'
+        },
+        {
+          id: 'app-6',
+          name: 'Omnichannel FAQ Bot',
+          type: 'Chatflow',
+          model: 'Gemini 2.5 Pro',
+          runs: '830',
+          targetView: 'chatflow',
+          es: 'Asistente embebible web/WhatsApp con respuestas verificadas y escalamiento a humano.',
+          en: 'Embeddable web/WhatsApp assistant with grounded answers and seamless human handoff.'
+        }
+      ],
+      nodes: {
+        trigger: {
+          title: 'Webhook / Inbound Event',
+          model: 'GPT-4o',
+          temp: '0.2',
+          prompt: 'POST /v1/triage\nValidate JSON payload: { customer_id, channel, message, priority_hint }'
+        },
+        rag: {
+          title: 'RAG Knowledge Retriever',
+          model: 'GPT-4o',
+          temp: '0.1',
+          prompt: 'Index: [Politicas_SLA, Manual_Comercial]\nMode: Hybrid (Vector + BM25)\nTop-K: 4 · Rerank: enabled'
+        },
+        llm: {
+          title: 'LLM Reasoning Engine',
+          model: 'GPT-4o',
+          temp: '0.2',
+          prompt: 'Eres el motor de orquestación de Lumio. Clasifica la solicitud, cita las fuentes RAG exactas y devuelve JSON válido con { intent, urgency, reply, citations }.'
+        },
+        action: {
+          title: 'CRM / Webhook Output',
+          model: 'GPT-4o',
+          temp: '0.0',
+          prompt: 'POST https://api.crm.company/v2/tickets\nHeaders: Authorization: Bearer {{env.CRM_KEY}}\nRetry: 3x exponential backoff'
+        }
+      },
+      logs: [
+        { time: '18:38:12', app: 'Support Triage Workflow', model: 'GPT-4o', latency: '342ms', tokens: '518', status: '200 OK' },
+        { time: '18:36:49', app: 'Lead Qualification Chatflow', model: 'Claude 3.7 Sonnet', latency: '410ms', tokens: '642', status: '200 OK' },
+        { time: '18:34:05', app: 'Enterprise RAG Copilot', model: 'Llama 3.3 70B', latency: '295ms', tokens: '488', status: '200 OK' },
+        { time: '18:31:22', app: 'Invoice & Contract Extractor', model: 'GPT-4o', latency: '520ms', tokens: '912', status: '200 OK' }
+      ]
+    };
+
+    const topbarTitle = document.getElementById('studio-topbar-title');
+    const activeAppPill = document.getElementById('studio-active-app-pill');
+    const wfAppTitle = document.getElementById('wf-current-app-title');
+    const appsGrid = document.getElementById('studio-apps-grid');
+    const logsTbody = document.getElementById('studio-logs-tbody');
+    const logsCount = document.getElementById('studio-logs-count');
+    const kpiApps = document.getElementById('kpi-active-apps');
+    const kpiRuns = document.getElementById('kpi-runs-24h');
+
+    function nowTimestamp() {
+      const d = new Date();
+      return [d.getHours(), d.getMinutes(), d.getSeconds()]
+        .map(function (n) { return String(n).padStart(2, '0'); })
+        .join(':');
+    }
+
+    function openStudio(defaultTab) {
+      studioState.isOpen = true;
+      studioEl.classList.add('is-open');
+      studioEl.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('is-studio-open');
+      if (defaultTab) switchStudioTab(defaultTab);
+      if (window.location.hash !== '#studio') {
+        try {
+          window.history.replaceState(null, '', '#studio');
+        } catch (_) {
+          // Ignore under restricted origins
+        }
+      }
+    }
+
+    function closeStudio() {
+      studioState.isOpen = false;
+      studioEl.classList.remove('is-open', 'is-sidebar-open');
+      studioEl.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('is-studio-open');
+      if (window.location.hash === '#studio') {
+        try {
+          window.history.replaceState(null, '', window.location.pathname + window.location.search);
+        } catch (_) {
+          // Ignore
+        }
+      }
+    }
+
+    function switchStudioTab(tabKey) {
+      studioState.activeTab = tabKey;
+      studioEl.classList.remove('is-sidebar-open');
+
+      document.querySelectorAll('.studio-nav__item').forEach(function (btn) {
+        const match = btn.dataset.studioTab === tabKey;
+        btn.classList.toggle('is-active', match);
+        btn.setAttribute('aria-selected', String(match));
+      });
+
+      document.querySelectorAll('.studio-view').forEach(function (view) {
+        view.classList.toggle('is-active', view.dataset.studioView === tabKey);
+      });
+
+      const dict = I18N[state.lang] || I18N.es;
+      const titleKey = 'studio.nav.' + tabKey;
+      if (topbarTitle && dict[titleKey]) {
+        topbarTitle.textContent = dict[titleKey];
+      }
+    }
+
+    function renderApps() {
+      if (!appsGrid) return;
+      const q = studioState.searchQuery.trim().toLowerCase();
+      const filtered = studioState.apps.filter(function (app) {
+        const matchesType = studioState.activeFilter === 'all' || app.type === studioState.activeFilter;
+        const desc = (app[state.lang] || app.es).toLowerCase();
+        const matchesQuery = !q || app.name.toLowerCase().includes(q) || desc.includes(q) || app.type.toLowerCase().includes(q);
+        return matchesType && matchesQuery;
+      });
+
+      const openCta = state.lang === 'en' ? 'Open →' : 'Abrir →';
+      appsGrid.innerHTML = filtered
+        .map(function (app) {
+          const desc = app[state.lang] || app.es;
+          return (
+            '<button type="button" class="app-card" data-open-app="' + app.id + '">' +
+            '<div class="app-card__top">' +
+            '<span class="app-type-badge app-type-badge--' + app.type + '">' + app.type + '</span>' +
+            '<span class="app-card__model">' + app.model + '</span>' +
+            '</div>' +
+            '<h3>' + app.name + '</h3>' +
+            '<p>' + desc + '</p>' +
+            '<div class="app-card__foot"><span>' + app.runs + ' runs</span><span class="app-card__cta">' + openCta + '</span></div>' +
+            '</button>'
+          );
+        })
+        .join('');
+
+      if (kpiApps) kpiApps.textContent = String(studioState.apps.length);
+      if (kpiRuns) kpiRuns.textContent = studioState.runs24h.toLocaleString('en-US');
+
+      appsGrid.querySelectorAll('[data-open-app]').forEach(function (card) {
+        card.addEventListener('click', function () {
+          const app = studioState.apps.find(function (a) { return a.id === card.dataset.openApp; });
+          if (!app) return;
+          studioState.activeAppName = app.name;
+          if (activeAppPill) activeAppPill.textContent = app.name;
+          if (wfAppTitle) wfAppTitle.textContent = app.name;
+          switchStudioTab(app.targetView || 'workflow');
+        });
+      });
+    }
+
+    function renderLogs(highlightFirst) {
+      if (!logsTbody) return;
+      logsTbody.innerHTML = studioState.logs
+        .map(function (row, idx) {
+          return (
+            '<tr class="' + (highlightFirst && idx === 0 ? 'is-new' : '') + '">' +
+            '<td>' + row.time + '</td>' +
+            '<td>' + row.app + '</td>' +
+            '<td>' + row.model + '</td>' +
+            '<td>' + row.latency + '</td>' +
+            '<td>' + row.tokens + '</td>' +
+            '<td><span class="status-ok-pill">' + row.status + '</span></td>' +
+            '</tr>'
+          );
+        })
+        .join('');
+      if (logsCount) logsCount.textContent = String(studioState.logs.length);
+    }
+
+    function addLogEntry(appName, model, latency, tokens) {
+      studioState.runs24h += 1;
+      if (kpiRuns) kpiRuns.textContent = studioState.runs24h.toLocaleString('en-US');
+      studioState.logs.unshift({
+        time: nowTimestamp(),
+        app: appName,
+        model: model,
+        latency: latency,
+        tokens: String(tokens),
+        status: '200 OK'
+      });
+      if (studioState.logs.length > 20) studioState.logs.pop();
+      renderLogs(true);
+    }
+
+    // Wire open/close Studio triggers
+    document.querySelectorAll('[data-open-studio]').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        openStudio('overview');
+      });
+    });
+
+    document.querySelectorAll('[data-close-studio]').forEach(function (btn) {
+      btn.addEventListener('click', closeStudio);
+    });
+
+    const brandHome = document.getElementById('studio-brand-home');
+    if (brandHome) brandHome.addEventListener('click', closeStudio);
+
+    // Mobile sidebar controls
+    const sbOpen = document.getElementById('studio-sidebar-open');
+    const sbClose = document.getElementById('studio-sidebar-close');
+    const sbBackdrop = document.getElementById('studio-sidebar-backdrop');
+    if (sbOpen) sbOpen.addEventListener('click', function () { studioEl.classList.add('is-sidebar-open'); });
+    if (sbClose) sbClose.addEventListener('click', function () { studioEl.classList.remove('is-sidebar-open'); });
+    if (sbBackdrop) sbBackdrop.addEventListener('click', function () { studioEl.classList.remove('is-sidebar-open'); });
+
+    // Studio tabs
+    document.querySelectorAll('.studio-nav__item').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        switchStudioTab(btn.dataset.studioTab);
+      });
+    });
+
+    // Overview search & filters
+    const searchInput = document.getElementById('studio-app-search');
+    if (searchInput) {
+      searchInput.addEventListener('input', function () {
+        studioState.searchQuery = searchInput.value;
+        renderApps();
+      });
+    }
+
+    document.querySelectorAll('#studio-app-filters .filter-pill').forEach(function (pill) {
+      pill.addEventListener('click', function () {
+        studioState.activeFilter = pill.dataset.filter || 'all';
+        document.querySelectorAll('#studio-app-filters .filter-pill').forEach(function (p) {
+          p.classList.toggle('is-active', p === pill);
+        });
+        renderApps();
+      });
+    });
+
+    // New App Modal
+    const newAppModal = document.getElementById('new-app-modal');
+    const openNewAppBtn = document.getElementById('open-new-app-btn');
+    const closeNewAppBtn = document.getElementById('new-app-close');
+    const newAppBackdrop = document.getElementById('new-app-backdrop');
+    const newAppForm = document.getElementById('new-app-form');
+
+    function setNewAppModal(open) {
+      if (!newAppModal) return;
+      newAppModal.classList.toggle('is-open', open);
+      newAppModal.setAttribute('aria-hidden', String(!open));
+    }
+
+    if (openNewAppBtn) openNewAppBtn.addEventListener('click', function () { setNewAppModal(true); });
+    if (closeNewAppBtn) closeNewAppBtn.addEventListener('click', function () { setNewAppModal(false); });
+    if (newAppBackdrop) newAppBackdrop.addEventListener('click', function () { setNewAppModal(false); });
+
+    if (newAppForm) {
+      newAppForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const nameEl = document.getElementById('new-app-name');
+        const typeEl = document.getElementById('new-app-type');
+        const descEl = document.getElementById('new-app-desc');
+        const name = (nameEl && nameEl.value.trim()) || 'Custom AI App';
+        const type = (typeEl && typeEl.value) || 'Workflow';
+        const desc = (descEl && descEl.value.trim()) || 'Custom Lumio orchestration pipeline.';
+        const targetView = type === 'Chatflow' || type === 'Agent' ? 'chatflow' : type === 'RAG' ? 'knowledge' : 'workflow';
+
+        studioState.apps.unshift({
+          id: 'app-' + Date.now(),
+          name: name,
+          type: type,
+          model: 'GPT-4o',
+          runs: '0',
+          targetView: targetView,
+          es: desc,
+          en: desc
+        });
+        studioState.activeAppName = name;
+        if (activeAppPill) activeAppPill.textContent = name;
+        if (wfAppTitle) wfAppTitle.textContent = name;
+        renderApps();
+        newAppForm.reset();
+        setNewAppModal(false);
+        switchStudioTab(targetView);
+      });
+    }
+
+    // Workflow Canvas Inspector & Execution
+    const inspTitle = document.getElementById('inspector-node-title');
+    const inspModel = document.getElementById('inspector-model');
+    const inspTemp = document.getElementById('inspector-temp');
+    const inspTempVal = document.getElementById('inspector-temp-val');
+    const inspPrompt = document.getElementById('inspector-prompt');
+    const wfLlmSummary = document.getElementById('wf-llm-summary');
+
+    function selectWorkflowNode(nodeKey) {
+      const cfg = studioState.nodes[nodeKey];
+      if (!cfg) return;
+      studioState.selectedNode = nodeKey;
+
+      document.querySelectorAll('.wf-node').forEach(function (n) {
+        n.classList.toggle('is-selected', n.dataset.wfNode === nodeKey);
+      });
+      if (inspTitle) inspTitle.textContent = cfg.title;
+      if (inspModel) inspModel.value = cfg.model;
+      if (inspTemp) inspTemp.value = cfg.temp;
+      if (inspTempVal) inspTempVal.textContent = cfg.temp;
+      if (inspPrompt) inspPrompt.value = cfg.prompt;
+    }
+
+    document.querySelectorAll('.wf-node').forEach(function (nodeBtn) {
+      nodeBtn.addEventListener('click', function () {
+        selectWorkflowNode(nodeBtn.dataset.wfNode);
+      });
+    });
+
+    function syncInspectorToNode() {
+      const cfg = studioState.nodes[studioState.selectedNode];
+      if (!cfg) return;
+      if (inspModel) cfg.model = inspModel.value;
+      if (inspTemp) {
+        cfg.temp = inspTemp.value;
+        if (inspTempVal) inspTempVal.textContent = cfg.temp;
+      }
+      if (inspPrompt) cfg.prompt = inspPrompt.value;
+      if (wfLlmSummary) {
+        wfLlmSummary.textContent = studioState.nodes.llm.model + ' · Temp ' + studioState.nodes.llm.temp;
+      }
+    }
+
+    if (inspModel) inspModel.addEventListener('change', syncInspectorToNode);
+    if (inspTemp) inspTemp.addEventListener('input', syncInspectorToNode);
+    if (inspPrompt) inspPrompt.addEventListener('input', syncInspectorToNode);
+    selectWorkflowNode('llm');
+
+    const wfRunBtn = document.getElementById('wf-run-btn');
+    const wfRunLabel = document.getElementById('wf-run-label');
+    const wfOutJson = document.getElementById('wf-output-json');
+    const wfOutMeta = document.getElementById('wf-output-meta');
+
+    if (wfRunBtn) {
+      wfRunBtn.addEventListener('click', function () {
+        if (studioState.wfRunning) return;
+        studioState.wfRunning = true;
+        wfRunBtn.disabled = true;
+        const dict = I18N[state.lang] || I18N.es;
+        if (wfRunLabel) wfRunLabel.textContent = dict['studio.wf.running'];
+        if (wfOutMeta) wfOutMeta.textContent = 'RUNNING...';
+
+        const order = ['trigger', 'rag', 'llm', 'action'];
+        const latencies = [18, 72, 248, 38];
+        order.forEach(function (k) {
+          const el = document.querySelector('.wf-node[data-wf-node="' + k + '"]');
+          const st = document.querySelector('[data-wf-status="' + k + '"]');
+          if (el) el.classList.remove('is-running', 'is-done');
+          if (st) st.textContent = 'QUEUED';
+        });
+
+        order.forEach(function (k, idx) {
+          setTimeout(function () {
+            if (idx > 0) {
+              const prev = document.querySelector('.wf-node[data-wf-node="' + order[idx - 1] + '"]');
+              const prevSt = document.querySelector('[data-wf-status="' + order[idx - 1] + '"]');
+              if (prev) {
+                prev.classList.remove('is-running');
+                prev.classList.add('is-done');
+              }
+              if (prevSt) prevSt.textContent = latencies[idx - 1] + 'ms';
+            }
+            const cur = document.querySelector('.wf-node[data-wf-node="' + k + '"]');
+            const curSt = document.querySelector('[data-wf-status="' + k + '"]');
+            if (cur) cur.classList.add('is-running');
+            if (curSt) curSt.textContent = 'RUNNING';
+
+            if (idx === order.length - 1) {
+              setTimeout(function () {
+                if (cur) {
+                  cur.classList.remove('is-running');
+                  cur.classList.add('is-done');
+                }
+                if (curSt) curSt.textContent = latencies[idx] + 'ms';
+                const totalMs = latencies.reduce(function (a, b) { return a + b; }, 0);
+                const activeModel = studioState.nodes.llm.model;
+                const payload = {
+                  status: 'success',
+                  app: studioState.activeAppName,
+                  model: activeModel,
+                  temperature: Number(studioState.nodes.llm.temp),
+                  latency_ms: totalMs,
+                  tokens_used: 486,
+                  citations: ['Politicas_SLA.docx · p.3', 'Manual_Comercial.pdf · p.14'],
+                  crm_dispatch: 'HTTP 200 OK'
+                };
+                if (wfOutJson) wfOutJson.textContent = JSON.stringify(payload, null, 2);
+                if (wfOutMeta) wfOutMeta.textContent = '200 OK · ' + totalMs + 'ms';
+                addLogEntry(studioState.activeAppName, activeModel, totalMs + 'ms', 486);
+
+                const latestDict = I18N[state.lang] || I18N.es;
+                if (wfRunLabel) wfRunLabel.textContent = latestDict['studio.wf.run'];
+                wfRunBtn.disabled = false;
+                studioState.wfRunning = false;
+              }, prefersReducedMotion ? 60 : 320);
+            }
+          }, prefersReducedMotion ? idx * 60 : idx * 360);
+        });
+      });
+    }
+
+    // Chatflow & Agent Sandbox
+    const chatMessages = document.getElementById('chat-messages');
+    const chatComposer = document.getElementById('chat-composer');
+    const chatInput = document.getElementById('chat-input');
+
+    function appendChatMessage(role, text, citations, meta) {
+      if (!chatMessages) return;
+      const div = document.createElement('div');
+      div.className = 'chat-msg chat-msg--' + role;
+      let html = '<div>' + text + '</div>';
+      if (citations && citations.length) {
+        html += '<div class="chat-citations">' + citations.map(function (c) {
+          return '<span class="citation-chip">' + c + '</span>';
+        }).join('') + '</div>';
+      }
+      if (meta) {
+        html += '<div class="chat-meta">' + meta + '</div>';
+      }
+      div.innerHTML = html;
+      chatMessages.appendChild(div);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function seedWelcomeChat() {
+      if (!chatMessages || chatMessages.children.length > 0) return;
+      const welcome =
+        state.lang === 'en'
+          ? 'Hello! I am your Lumio RAG + Agent sandbox. Ask a question or click any quick prompt above to inspect live citations and latency.'
+          : '¡Hola! Soy tu sandbox de Lumio RAG + Agent. Escribe una consulta o haz clic en un prompt rápido para ver citas verificables y telemetría en vivo.';
+      appendChatMessage('bot', welcome, ['Documentacion_Producto.pdf · p.1'], 'Lumio Agent · Ready');
+    }
+
+    function handleChatSubmit(promptText) {
+      const clean = promptText.trim();
+      if (!clean) return;
+      appendChatMessage('user', clean);
+
+      const lower = clean.toLowerCase();
+      let reply = '';
+      let citations = ['Manual_Comercial.pdf · p.14', 'Politicas_SLA.docx · p.3'];
+      let latency = 380;
+      let tokens = 412;
+
+      if (lower.includes('sla') || lower.includes('empresarial') || lower.includes('enterprise')) {
+        reply =
+          state.lang === 'en'
+            ? 'Enterprise plans guarantee 99.9% uptime SLA with < 15 min critical incident response, dedicated RBAC audit logs, and automatic multi-LLM failover.'
+            : 'Los planes empresariales garantizan un SLA de 99.9% de disponibilidad, respuesta crítica en < 15 min, auditoría RBAC y failover automático multi-LLM.';
+        citations = ['Politicas_SLA.docx · p.3', 'Manual_Comercial.pdf · p.14'];
+        latency = 348;
+        tokens = 394;
+      } else if (lower.includes('docker') || lower.includes('local') || lower.includes('ollama')) {
+        reply =
+          state.lang === 'en'
+            ? 'Run `docker compose up -d` inside `lumio/docker` and connect Ollama or vLLM in Model Providers for 100% private self-hosted inference.'
+            : 'Ejecuta `docker compose up -d` dentro de `lumio/docker` y conecta Ollama o vLLM en Proveedores de Modelos para inferencia 100% privada y self-hosted.';
+        citations = ['Documentacion_Producto.pdf · p.8', 'Docker_SelfHost.md · p.2'];
+        latency = 365;
+        tokens = 428;
+      } else {
+        reply =
+          state.lang === 'en'
+            ? 'Lumio scores inbound leads against your ICP criteria, retrieves pricing & objection rules from your RAG Knowledge Base, and dispatches structured JSON straight to your CRM.'
+            : 'Lumio califica cada prospecto según tu ICP, recupera reglas comerciales y precios desde tu base RAG y envía un JSON estructurado directo a tu CRM.';
+        citations = ['Manual_Comercial.pdf · p.14', 'Playbook_CRM.pdf · p.6'];
+        latency = 392;
+        tokens = 445;
+      }
+
+      setTimeout(function () {
+        appendChatMessage(
+          'bot',
+          reply,
+          citations,
+          studioState.nodes.llm.model + ' · ' + latency + 'ms · ' + tokens + ' tokens'
+        );
+        addLogEntry('Chatflow Sandbox', studioState.nodes.llm.model, latency + 'ms', tokens);
+      }, prefersReducedMotion ? 50 : 280);
+    }
+
+    if (chatComposer) {
+      chatComposer.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!chatInput) return;
+        handleChatSubmit(chatInput.value);
+        chatInput.value = '';
+      });
+    }
+
+    document.querySelectorAll('.quick-prompt-chip').forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        handleChatSubmit(chip.textContent || '');
+      });
+    });
+
+    // Knowledge RAG Retrieval Tester
+    const ragForm = document.getElementById('rag-test-form');
+    const ragInput = document.getElementById('rag-test-input');
+    const ragResults = document.getElementById('rag-test-results');
+
+    function renderRagHits(query) {
+      if (!ragResults) return;
+      const q = (query || 'SLA').trim();
+      const hits =
+        state.lang === 'en'
+          ? [
+              { src: 'Politicas_SLA.docx · p.3', score: '0.96', text: 'Enterprise SLA guarantees 99.9% runtime availability with sub-second streaming and automated failover for query: "' + q + '".' },
+              { src: 'Manual_Comercial.pdf · p.14', score: '0.91', text: 'Dedicated onboarding, RBAC permissions, and custom CRM connectors included across Business & Enterprise tiers.' },
+              { src: 'Documentacion_Producto.pdf · p.8', score: '0.87', text: 'Hybrid retrieval combines dense embeddings with BM25 lexical scoring and cross-encoder reranking.' }
+            ]
+          : [
+              { src: 'Politicas_SLA.docx · p.3', score: '0.96', text: 'El SLA empresarial garantiza 99.9% de disponibilidad con streaming sub-segundo y failover automático para: "' + q + '".' },
+              { src: 'Manual_Comercial.pdf · p.14', score: '0.91', text: 'Incluye onboarding dedicado, control RBAC y conectores CRM personalizados en planes Business y Enterprise.' },
+              { src: 'Documentacion_Producto.pdf · p.8', score: '0.87', text: 'La búsqueda híbrida combina embeddings vectoriales con BM25 y reranking de alta precisión.' }
+            ];
+
+      ragResults.innerHTML = hits
+        .map(function (h) {
+          return (
+            '<div class="rag-hit">' +
+            '<div class="rag-hit__head"><strong>' + h.src + '</strong><span class="rag-hit__score">score ' + h.score + '</span></div>' +
+            '<p>' + h.text + '</p>' +
+            '</div>'
+          );
+        })
+        .join('');
+    }
+
+    if (ragForm) {
+      ragForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        renderRagHits(ragInput ? ragInput.value : '');
+      });
+    }
+
+    // Sync language updates into dynamic studio views
+    studioOnLangChange = function () {
+      renderApps();
+      renderRagHits(ragInput ? ragInput.value : '');
+      const dict = I18N[state.lang] || I18N.es;
+      const titleKey = 'studio.nav.' + studioState.activeTab;
+      if (topbarTitle && dict[titleKey]) topbarTitle.textContent = dict[titleKey];
+    };
+
+    // Hash deep-linking (#studio) & Escape key
+    window.addEventListener('hashchange', function () {
+      if (window.location.hash === '#studio' && !studioState.isOpen) {
+        openStudio('overview');
+      }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        if (newAppModal && newAppModal.classList.contains('is-open')) {
+          setNewAppModal(false);
+        } else if (studioState.isOpen) {
+          closeStudio();
+        }
+      }
+    });
+
+    // Initial renders
+    renderApps();
+    renderLogs(false);
+    seedWelcomeChat();
+    renderRagHits(ragInput ? ragInput.value : '');
+
+    if (window.location.hash === '#studio') {
+      openStudio('overview');
+    }
+  }
+
   /* ==================== BOOTSTRAP ==================== */
   document.addEventListener('DOMContentLoaded', function () {
     initPreloader();
@@ -1043,5 +1793,6 @@
     initShowcase();
     initPipelineSimulator();
     initRevealsAndSpotlight();
+    initStudioDashboard();
   });
 })();

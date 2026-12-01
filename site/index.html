@@ -95,13 +95,13 @@
           </svg>
         </button>
 
-        <a href="#empezar" class="btn btn--primary navbar__cta">
-          <span data-i18n="nav.cta">Explorar Estudio</span>
+        <button type="button" class="btn btn--primary navbar__cta" data-open-studio>
+          <span data-i18n="nav.cta">Abrir Studio</span>
           <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 12h14"></path>
             <path d="m12 5 7 7-7 7"></path>
           </svg>
-        </a>
+        </button>
 
         <button type="button" class="hamburger" id="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
           <span class="hamburger__line"></span>
@@ -140,13 +140,13 @@
         <a href="#arquitectura" class="mobile-drawer__link" data-i18n="nav.architecture">Arquitectura</a>
       </nav>
       <div class="mobile-drawer__footer">
-        <a href="#empezar" class="btn btn--primary btn--full mobile-drawer__cta">
-          <span data-i18n="nav.cta">Explorar Estudio</span>
+        <button type="button" class="btn btn--primary btn--full mobile-drawer__cta" data-open-studio>
+          <span data-i18n="nav.cta">Abrir Studio</span>
           <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 12h14"></path>
             <path d="m12 5 7 7-7 7"></path>
           </svg>
-        </a>
+        </button>
       </div>
     </div>
   </div>
@@ -172,13 +172,13 @@
           </p>
 
           <div class="hero__actions reveal-hero" style="--delay: 0.5s">
-            <a href="#modulos" class="btn btn--primary btn--lg">
-              <span data-i18n="hero.ctaPrimary">Ver Módulos en Vivo</span>
+            <button type="button" class="btn btn--primary btn--lg" data-open-studio>
+              <span data-i18n="hero.ctaPrimary">Abrir Studio</span>
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14"></path>
                 <path d="m12 5 7 7-7 7"></path>
               </svg>
-            </a>
+            </button>
             <a href="#como-funciona" class="btn btn--ghost btn--lg">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polygon points="6 3 20 12 6 21 6 3"></polygon>
@@ -741,13 +741,13 @@
             Únete a los equipos de ingeniería y negocios que orquestan automatizaciones inteligentes con claridad, velocidad y control absoluto.
           </p>
           <div class="cta-banner__actions">
-            <a href="#modulos" class="btn btn--primary btn--lg">
-              <span data-i18n="cta.primary">Lanzar Lumio Studio</span>
+            <button type="button" class="btn btn--primary btn--lg" data-open-studio>
+              <span data-i18n="cta.primary">Abrir Studio</span>
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14"></path>
                 <path d="m12 5 7 7-7 7"></path>
               </svg>
-            </a>
+            </button>
             <a href="#como-funciona" class="btn btn--ghost btn--lg">
               <span data-i18n="cta.secondary">Probar Simulador</span>
             </a>
@@ -813,6 +813,464 @@
       </div>
     </div>
   </footer>
+
+  <!-- ==================== INTERACTIVE LUMIO STUDIO DASHBOARD ==================== -->
+  <section id="lumio-studio" class="studio" aria-hidden="true" aria-label="Lumio Studio Dashboard">
+    <div class="studio__backdrop-mobile" id="studio-sidebar-backdrop"></div>
+
+    <!-- Left Sidebar (Collapsible Drawer on Mobile) -->
+    <aside class="studio-sidebar" id="studio-sidebar" aria-label="Navegación de Lumio Studio">
+      <div class="studio-sidebar__head">
+        <button type="button" class="studio-brand-btn" id="studio-brand-home" aria-label="Volver a Landing">
+          <img
+            src="./logo/lumio-logo.svg"
+            data-logo-dark="./logo/lumio-logo.svg"
+            data-logo-light="./logo/lumio-logo-light.svg"
+            alt="LUMIO"
+            class="theme-logo"
+            width="118"
+            height="32"
+          />
+        </button>
+        <button type="button" class="control-pill control-pill--icon studio-sidebar__close" id="studio-sidebar-close" aria-label="Cerrar menú lateral">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="studio-nav" role="tablist" aria-label="Vistas del Dashboard">
+        <button type="button" class="studio-nav__item is-active" role="tab" aria-selected="true" data-studio-tab="overview">
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+            <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+            <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+            <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+          </svg>
+          <span data-i18n="studio.nav.overview">Apps &amp; Overview</span>
+        </button>
+
+        <button type="button" class="studio-nav__item" role="tab" aria-selected="false" data-studio-tab="workflow">
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="8" height="8" x="3" y="3" rx="2"></rect>
+            <path d="M7 11v4a2 2 0 0 0 2 2h4"></path>
+            <rect width="8" height="8" x="13" y="13" rx="2"></rect>
+          </svg>
+          <span data-i18n="studio.nav.workflow">Workflow Canvas</span>
+        </button>
+
+        <button type="button" class="studio-nav__item" role="tab" aria-selected="false" data-studio-tab="chatflow">
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            <path d="M8 10h8"></path>
+            <path d="M8 14h4"></path>
+          </svg>
+          <span data-i18n="studio.nav.chatflow">Chatflow Sandbox</span>
+        </button>
+
+        <button type="button" class="studio-nav__item" role="tab" aria-selected="false" data-studio-tab="knowledge">
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+            <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+            <path d="M3 12A9 3 0 0 0 21 12"></path>
+          </svg>
+          <span data-i18n="studio.nav.knowledge">Knowledge RAG</span>
+        </button>
+
+        <button type="button" class="studio-nav__item" role="tab" aria-selected="false" data-studio-tab="logs">
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+          </svg>
+          <span data-i18n="studio.nav.logs">LLMOps Logs</span>
+          <span class="studio-nav__count" id="studio-logs-count">4</span>
+        </button>
+      </nav>
+
+      <div class="studio-sidebar__foot">
+        <div class="workspace-pill">
+          <span class="pulse-dot"></span>
+          <div class="workspace-pill__text">
+            <strong>Lumio Workspace</strong>
+            <span data-i18n="studio.status">Self-Hosted Demo · Ready</span>
+          </div>
+        </div>
+        <button type="button" class="btn btn--ghost btn--sm btn--full studio-exit-sidebar" data-close-studio>
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m12 19-7-7 7-7"></path>
+            <path d="M19 12H5"></path>
+          </svg>
+          <span data-i18n="studio.backLanding">Volver a Landing</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Dashboard Column -->
+    <div class="studio-main">
+      <!-- Studio Topbar -->
+      <header class="studio-topbar">
+        <div class="studio-topbar__left">
+          <button type="button" class="control-pill control-pill--icon studio-mobile-menu" id="studio-sidebar-open" aria-label="Abrir navegación del estudio">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg>
+          </button>
+          <div class="studio-breadcrumb">
+            <span class="studio-breadcrumb__root">LUMIO STUDIO</span>
+            <span class="studio-breadcrumb__sep">/</span>
+            <strong id="studio-topbar-title" data-i18n="studio.nav.overview">Apps &amp; Overview</strong>
+            <span class="studio-active-app" id="studio-active-app-pill">Support Triage Workflow</span>
+          </div>
+        </div>
+
+        <div class="studio-topbar__right">
+          <button type="button" class="control-pill" id="studio-lang-toggle" aria-label="Cambiar idioma">
+            <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <span class="lang-sync-label">ES</span>
+          </button>
+
+          <button type="button" class="control-pill control-pill--icon" id="studio-theme-toggle" aria-label="Cambiar tema">
+            <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path><path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path><path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+            <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+
+          <button type="button" class="btn btn--ghost btn--sm" id="studio-exit-btn" data-close-studio>
+            <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m12 19-7-7 7-7"></path>
+              <path d="M19 12H5"></path>
+            </svg>
+            <span>Landing</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Studio Scrollable Content Area -->
+      <div class="studio-body">
+        <!-- VIEW 1: APPS & OVERVIEW -->
+        <div class="studio-view is-active" data-studio-view="overview">
+          <div class="studio-kpi-grid">
+            <article class="kpi-card">
+              <span class="kpi-card__label" data-i18n="studio.kpi.apps">Apps Activas</span>
+              <strong class="kpi-card__val" id="kpi-active-apps">6</strong>
+              <span class="kpi-card__trend kpi-card__trend--up">+2 esta semana</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-card__label" data-i18n="studio.kpi.runs">Ejecuciones (24h)</span>
+              <strong class="kpi-card__val" id="kpi-runs-24h">14,820</strong>
+              <span class="kpi-card__trend kpi-card__trend--up">+18.4% vs ayer</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-card__label" data-i18n="studio.kpi.latency">Latencia Promedio</span>
+              <strong class="kpi-card__val">420ms</strong>
+              <span class="kpi-card__trend kpi-card__trend--cyan">P95: 680ms</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-card__label" data-i18n="studio.kpi.success">Tasa de Éxito</span>
+              <strong class="kpi-card__val">99.8%</strong>
+              <span class="kpi-card__trend kpi-card__trend--up">SLA Óptimo</span>
+            </article>
+          </div>
+
+          <div class="studio-toolbar">
+            <div class="studio-search">
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input type="search" id="studio-app-search" placeholder="Buscar workflows, agentes o pipelines..." aria-label="Buscar aplicaciones" />
+            </div>
+
+            <div class="studio-filters" id="studio-app-filters" role="group" aria-label="Filtrar por tipo">
+              <button type="button" class="filter-pill is-active" data-filter="all" data-i18n="studio.filter.all">Todos</button>
+              <button type="button" class="filter-pill" data-filter="Workflow">Workflow</button>
+              <button type="button" class="filter-pill" data-filter="Chatflow">Chatflow</button>
+              <button type="button" class="filter-pill" data-filter="Agent">Agent</button>
+              <button type="button" class="filter-pill" data-filter="RAG">RAG</button>
+            </div>
+
+            <button type="button" class="btn btn--primary btn--sm" id="open-new-app-btn">
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg>
+              <span data-i18n="studio.newApp">Nueva App</span>
+            </button>
+          </div>
+
+          <div class="studio-apps-grid" id="studio-apps-grid"></div>
+        </div>
+
+        <!-- VIEW 2: WORKFLOW CANVAS -->
+        <div class="studio-view" data-studio-view="workflow">
+          <div class="wf-header">
+            <div>
+              <h2 class="wf-header__title" id="wf-current-app-title">Support Triage Workflow</h2>
+              <p class="wf-header__sub" data-i18n="studio.wf.sub">Haz clic en cualquier nodo para editar su modelo, temperatura y prompt en vivo.</p>
+            </div>
+            <button type="button" class="btn btn--primary" id="wf-run-btn">
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="6 3 20 12 6 21 6 3"></polygon>
+              </svg>
+              <span id="wf-run-label" data-i18n="studio.wf.run">Ejecutar Flujo</span>
+            </button>
+          </div>
+
+          <div class="wf-layout">
+            <div class="wf-canvas-panel">
+              <div class="wf-canvas-grid" id="wf-canvas-nodes">
+                <button type="button" class="wf-node is-selected" data-wf-node="trigger">
+                  <div class="wf-node__top">
+                    <span class="wf-node__badge wf-node__badge--violet">01 · TRIGGER</span>
+                    <span class="wf-node__status" data-wf-status="trigger">IDLE</span>
+                  </div>
+                  <strong>Webhook / Inbound Event</strong>
+                  <span>POST /v1/triage · JSON payload</span>
+                </button>
+
+                <div class="wf-connector" aria-hidden="true"></div>
+
+                <button type="button" class="wf-node" data-wf-node="rag">
+                  <div class="wf-node__top">
+                    <span class="wf-node__badge wf-node__badge--indigo">02 · RETRIEVER</span>
+                    <span class="wf-node__status" data-wf-status="rag">IDLE</span>
+                  </div>
+                  <strong>RAG Knowledge Retriever</strong>
+                  <span>Hybrid Vector + BM25 · Top-4</span>
+                </button>
+
+                <div class="wf-connector" aria-hidden="true"></div>
+
+                <button type="button" class="wf-node" data-wf-node="llm">
+                  <div class="wf-node__top">
+                    <span class="wf-node__badge wf-node__badge--cyan">03 · LLM NODE</span>
+                    <span class="wf-node__status" data-wf-status="llm">IDLE</span>
+                  </div>
+                  <strong>LLM Reasoning Engine</strong>
+                  <span id="wf-llm-summary">GPT-4o · Temp 0.2</span>
+                </button>
+
+                <div class="wf-connector" aria-hidden="true"></div>
+
+                <button type="button" class="wf-node" data-wf-node="action">
+                  <div class="wf-node__top">
+                    <span class="wf-node__badge wf-node__badge--emerald">04 · ACTION</span>
+                    <span class="wf-node__status" data-wf-status="action">IDLE</span>
+                  </div>
+                  <strong>CRM / Webhook Output</strong>
+                  <span>Structured JSON + Trace Push</span>
+                </button>
+              </div>
+
+              <div class="wf-output-box">
+                <div class="wf-output-box__head">
+                  <span data-i18n="studio.wf.outputTitle">RESULTADO JSON EN VIVO</span>
+                  <span id="wf-output-meta" class="wf-output-box__meta">READY</span>
+                </div>
+                <pre class="wf-output-code" id="wf-output-json"><code>{
+  "status": "ready",
+  "hint": "Presiona 'Ejecutar Flujo' para simular la ejecución completa del grafo."
+}</code></pre>
+              </div>
+            </div>
+
+            <!-- Right Inspector Panel -->
+            <aside class="wf-inspector" aria-label="Inspector de Nodo">
+              <div class="wf-inspector__head">
+                <span class="wf-inspector__kicker" data-i18n="studio.wf.inspector">INSPECTOR DE NODO</span>
+                <h3 id="inspector-node-title">Webhook / Inbound Event</h3>
+              </div>
+
+              <div class="wf-field">
+                <label for="inspector-model" data-i18n="studio.wf.model">Modelo LLM</label>
+                <select id="inspector-model" class="studio-input">
+                  <option value="GPT-4o">GPT-4o (OpenAI)</option>
+                  <option value="Claude 3.7 Sonnet">Claude 3.7 Sonnet (Anthropic)</option>
+                  <option value="Llama 3.3 70B">Llama 3.3 70B (Self-Hosted)</option>
+                  <option value="Gemini 2.5 Pro">Gemini 2.5 Pro (Google)</option>
+                </select>
+              </div>
+
+              <div class="wf-field">
+                <div class="wf-field__row">
+                  <label for="inspector-temp" data-i18n="studio.wf.temp">Temperatura</label>
+                  <span id="inspector-temp-val" class="wf-field__val">0.2</span>
+                </div>
+                <input type="range" id="inspector-temp" min="0" max="1" step="0.1" value="0.2" class="studio-range" />
+              </div>
+
+              <div class="wf-field">
+                <label for="inspector-prompt" data-i18n="studio.wf.prompt">System Prompt / Configuración</label>
+                <textarea id="inspector-prompt" rows="6" class="studio-input studio-textarea"></textarea>
+              </div>
+
+              <div class="wf-inspector__note" id="inspector-saved-note" data-i18n="studio.wf.autosave">
+                Cambios sincronizados automáticamente en el lienzo.
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- VIEW 3: CHATFLOW & AGENT SANDBOX -->
+        <div class="studio-view" data-studio-view="chatflow">
+          <div class="chat-shell">
+            <div class="chat-shell__head">
+              <div>
+                <h2 class="wf-header__title" data-i18n="studio.chat.title">Chatflow &amp; Agent Sandbox</h2>
+                <p class="wf-header__sub" data-i18n="studio.chat.sub">Prueba respuestas en tiempo real con citas verificables de tu base RAG y métricas de tokens.</p>
+              </div>
+              <span class="window-chrome__badge">RAG + AGENT LIVE</span>
+            </div>
+
+            <div class="chat-quick-prompts" id="chat-quick-prompts">
+              <button type="button" class="quick-prompt-chip" data-prompt-idx="0" data-i18n="studio.chat.p1">¿Cuál es el SLA de respuesta para planes empresariales?</button>
+              <button type="button" class="quick-prompt-chip" data-prompt-idx="1" data-i18n="studio.chat.p2">Resume el proceso de calificación de leads en CRM</button>
+              <button type="button" class="quick-prompt-chip" data-prompt-idx="2" data-i18n="studio.chat.p3">¿Cómo desplegar Lumio en Docker con modelos locales?</button>
+            </div>
+
+            <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+
+            <form class="chat-composer" id="chat-composer">
+              <input type="text" id="chat-input" class="studio-input" placeholder="Escribe un mensaje para probar el agente con RAG..." autocomplete="off" />
+              <button type="submit" class="btn btn--primary" id="chat-send-btn">
+                <span data-i18n="studio.chat.send">Enviar</span>
+                <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  <path d="M22 2 11 13"></path>
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- VIEW 4: KNOWLEDGE RAG -->
+        <div class="studio-view" data-studio-view="knowledge">
+          <div class="wf-header">
+            <div>
+              <h2 class="wf-header__title" data-i18n="studio.rag.title">Bases de Conocimiento (RAG)</h2>
+              <p class="wf-header__sub" data-i18n="studio.rag.sub">Índices vectoriales híbridos sincronizados y listos para citación exacta.</p>
+            </div>
+          </div>
+
+          <div class="rag-grid">
+            <article class="rag-card">
+              <div class="rag-card__top">
+                <span class="rag-badge">INDEXED · READY</span>
+                <span class="rag-chunks">1,240 chunks</span>
+              </div>
+              <h3>Documentación Producto</h3>
+              <p data-i18n="studio.rag.kb1">Guías técnicas, API REST, SDKs Node/Python y despliegue Docker.</p>
+              <div class="rag-card__meta"><span>text-embedding-3-large</span><span>Qdrant Hybrid</span></div>
+            </article>
+
+            <article class="rag-card">
+              <div class="rag-card__top">
+                <span class="rag-badge">INDEXED · READY</span>
+                <span class="rag-chunks">860 chunks</span>
+              </div>
+              <h3>Manual de Ventas</h3>
+              <p data-i18n="studio.rag.kb2">Playbooks comerciales, manejo de objeciones, precios y propuestas B2B.</p>
+              <div class="rag-card__meta"><span>text-embedding-3-large</span><span>BM25 + Rerank</span></div>
+            </article>
+
+            <article class="rag-card">
+              <div class="rag-card__top">
+                <span class="rag-badge">INDEXED · READY</span>
+                <span class="rag-chunks">512 chunks</span>
+              </div>
+              <h3>Políticas de Soporte</h3>
+              <p data-i18n="studio.rag.kb3">Acuerdos SLA, escalamiento de tickets, reembolsos y seguridad RBAC.</p>
+              <div class="rag-card__meta"><span>text-embedding-3-large</span><span>Citations ON</span></div>
+            </article>
+          </div>
+
+          <div class="rag-tester">
+            <h3 data-i18n="studio.rag.testTitle">Prueba de Recuperación Híbrida (Retrieval Test)</h3>
+            <form class="rag-tester__form" id="rag-test-form">
+              <input type="text" id="rag-test-input" class="studio-input" value="política SLA soporte empresarial 99.9%" aria-label="Consulta de prueba RAG" />
+              <button type="submit" class="btn btn--primary btn--sm" data-i18n="studio.rag.testBtn">Probar Búsqueda</button>
+            </form>
+            <div class="rag-results" id="rag-test-results"></div>
+          </div>
+        </div>
+
+        <!-- VIEW 5: LLMOPS LOGS -->
+        <div class="studio-view" data-studio-view="logs">
+          <div class="wf-header">
+            <div>
+              <h2 class="wf-header__title" data-i18n="studio.logs.title">LLMOps — Trazas de Ejecución en Vivo</h2>
+              <p class="wf-header__sub" data-i18n="studio.logs.sub">Cada ejecución en Workflow Canvas o Chatflow Sandbox se registra automáticamente aquí.</p>
+            </div>
+          </div>
+
+          <div class="logs-table-wrap">
+            <table class="logs-table">
+              <thead>
+                <tr>
+                  <th data-i18n="studio.logs.colTime">Timestamp</th>
+                  <th data-i18n="studio.logs.colApp">App</th>
+                  <th data-i18n="studio.logs.colModel">Modelo</th>
+                  <th data-i18n="studio.logs.colLatency">Latencia</th>
+                  <th data-i18n="studio.logs.colTokens">Tokens</th>
+                  <th data-i18n="studio.logs.colStatus">Estado</th>
+                </tr>
+              </thead>
+              <tbody id="studio-logs-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Create New App Modal -->
+  <div class="studio-modal" id="new-app-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Crear nueva aplicación">
+    <div class="studio-modal__backdrop" id="new-app-backdrop"></div>
+    <div class="studio-modal__panel">
+      <div class="studio-modal__head">
+        <h3 data-i18n="studio.modal.title">Crear Nueva App en Lumio</h3>
+        <button type="button" class="control-pill control-pill--icon" id="new-app-close" aria-label="Cerrar">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <form id="new-app-form" class="studio-modal__form">
+        <div class="wf-field">
+          <label for="new-app-name" data-i18n="studio.modal.name">Nombre de la App</label>
+          <input type="text" id="new-app-name" class="studio-input" required placeholder="Ej. Asistente de Cobranza IA" />
+        </div>
+        <div class="wf-field">
+          <label for="new-app-type" data-i18n="studio.modal.type">Tipo de Motor</label>
+          <select id="new-app-type" class="studio-input">
+            <option value="Workflow">Workflow</option>
+            <option value="Chatflow">Chatflow</option>
+            <option value="Agent">Agent</option>
+            <option value="RAG">RAG</option>
+          </select>
+        </div>
+        <div class="wf-field">
+          <label for="new-app-desc" data-i18n="studio.modal.desc">Descripción</label>
+          <input type="text" id="new-app-desc" class="studio-input" required placeholder="Automatización conectada a CRM y base RAG" />
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" data-i18n="studio.modal.submit">Crear y Abrir</button>
+      </form>
+    </div>
+  </div>
 
   <!-- HD Lightbox Modal -->
   <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Vista ampliada">
