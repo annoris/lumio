@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>LUMIO — Orquestación de Agentes y Flujos de IA listos para Producción</title>
-  <meta name="description" content="Lumio es la plataforma open-source de orquestación de IA para diseñar, depurar y desplegar flujos visuales, agentes autónomos, RAG híbrido y chatbots listos para producción." />
+  <title>LUMIO — Production-Ready AI Agents &amp; Workflow Orchestration</title>
+  <meta name="description" content="Lumio is the open-source AI orchestration platform for designing, debugging, and shipping visual workflows, autonomous agents, hybrid RAG pipelines, and enterprise chatbots." />
   <meta name="theme-color" content="#07090F" />
   <link rel="icon" type="image/svg+xml" href="./logo/lumio-mark.svg" />
 
@@ -59,25 +59,15 @@
         />
       </a>
 
-      <nav class="navbar__nav" aria-label="Navegación principal">
-        <a href="#modulos" class="navbar__link" data-i18n="nav.modules">Módulos</a>
-        <a href="#como-funciona" class="navbar__link" data-i18n="nav.how">Cómo Funciona</a>
-        <a href="#capacidades" class="navbar__link" data-i18n="nav.capabilities">Capacidades</a>
-        <a href="#arquitectura" class="navbar__link" data-i18n="nav.architecture">Arquitectura</a>
+      <nav class="navbar__nav" aria-label="Primary navigation">
+        <a href="#modulos" class="navbar__link">Modules</a>
+        <a href="#como-funciona" class="navbar__link">How It Works</a>
+        <a href="#capacidades" class="navbar__link">Capabilities</a>
+        <a href="#arquitectura" class="navbar__link">Architecture</a>
       </nav>
 
       <div class="navbar__actions">
-        <button type="button" class="control-pill" id="lang-toggle" aria-label="Cambiar idioma" title="ES / EN">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10"></circle>
-            <path d="M2 12h20"></path>
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-          </svg>
-          <span id="lang-toggle-label">ES</span>
-        </button>
-
-        <button type="button" class="control-pill control-pill--icon" id="theme-toggle" aria-label="Cambiar tema claro u oscuro" title="Dark / Light">
-          <!-- Sun Icon (shown in dark mode to switch to light) -->
+        <button type="button" class="control-pill control-pill--icon" id="theme-toggle" aria-label="Toggle light or dark theme" title="Dark / Light">
           <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2"></path>
@@ -89,21 +79,20 @@
             <path d="m6.34 17.66-1.41 1.41"></path>
             <path d="m19.07 4.93-1.41 1.41"></path>
           </svg>
-          <!-- Moon Icon (shown in light mode to switch to dark) -->
           <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
           </svg>
         </button>
 
         <button type="button" class="btn btn--primary navbar__cta" data-open-studio>
-          <span data-i18n="nav.cta">Abrir Studio</span>
+          <span>Launch Studio</span>
           <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 12h14"></path>
             <path d="m12 5 7 7-7 7"></path>
           </svg>
         </button>
 
-        <button type="button" class="hamburger" id="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+        <button type="button" class="hamburger" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
           <span class="hamburger__line"></span>
           <span class="hamburger__line"></span>
           <span class="hamburger__line"></span>
@@ -115,7 +104,7 @@
   <!-- Animated Mobile Drawer -->
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
     <div class="mobile-drawer__backdrop" id="mobile-drawer-backdrop"></div>
-    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Menú móvil">
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Mobile menu">
       <div class="mobile-drawer__head">
         <img
           src="./logo/lumio-logo.svg"
@@ -126,7 +115,7 @@
           width="116"
           height="32"
         />
-        <button type="button" class="control-pill control-pill--icon" id="mobile-menu-close" aria-label="Cerrar menú">
+        <button type="button" class="control-pill control-pill--icon" id="mobile-menu-close" aria-label="Close menu">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 6 6 18"></path>
             <path d="m6 6 12 12"></path>
@@ -134,14 +123,14 @@
         </button>
       </div>
       <nav class="mobile-drawer__nav">
-        <a href="#modulos" class="mobile-drawer__link" data-i18n="nav.modules">Módulos</a>
-        <a href="#como-funciona" class="mobile-drawer__link" data-i18n="nav.how">Cómo Funciona</a>
-        <a href="#capacidades" class="mobile-drawer__link" data-i18n="nav.capabilities">Capacidades</a>
-        <a href="#arquitectura" class="mobile-drawer__link" data-i18n="nav.architecture">Arquitectura</a>
+        <a href="#modulos" class="mobile-drawer__link">Modules</a>
+        <a href="#como-funciona" class="mobile-drawer__link">How It Works</a>
+        <a href="#capacidades" class="mobile-drawer__link">Capabilities</a>
+        <a href="#arquitectura" class="mobile-drawer__link">Architecture</a>
       </nav>
       <div class="mobile-drawer__footer">
         <button type="button" class="btn btn--primary btn--full mobile-drawer__cta" data-open-studio>
-          <span data-i18n="nav.cta">Abrir Studio</span>
+          <span>Launch Studio</span>
           <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 12h14"></path>
             <path d="m12 5 7 7-7 7"></path>
@@ -158,22 +147,22 @@
         <div class="hero__copy">
           <div class="eyebrow-pill reveal-hero" style="--delay: 0.05s">
             <span class="pulse-dot"></span>
-            <span data-i18n="hero.eyebrow">LUMIO AI STUDIO · OPEN-SOURCE LLMOps &amp; AGENTIC WORKFLOWS</span>
+            <span>LUMIO AI STUDIO · OPEN-SOURCE LLMOps &amp; AGENTIC WORKFLOWS</span>
           </div>
 
           <h1 class="hero__title">
-            <span class="line-mask"><span class="line-reveal" style="--delay: 0.12s" data-i18n="hero.line1">Ilumina tus operaciones con</span></span>
-            <span class="line-mask"><span class="line-reveal hero__title-gradient" style="--delay: 0.22s" data-i18n="hero.line2">agentes y flujos de IA</span></span>
-            <span class="line-mask"><span class="line-reveal" style="--delay: 0.32s" data-i18n="hero.line3">listos para producción.</span></span>
+            <span class="line-mask"><span class="line-reveal" style="--delay: 0.12s">Illuminate your operations with</span></span>
+            <span class="line-mask"><span class="line-reveal hero__title-gradient" style="--delay: 0.22s">production-ready AI</span></span>
+            <span class="line-mask"><span class="line-reveal" style="--delay: 0.32s">agents and workflows.</span></span>
           </h1>
 
-          <p class="hero__subtitle reveal-hero" style="--delay: 0.42s" data-i18n="hero.subtitle">
-            Diseña flujos visuales, conecta bases de conocimiento RAG con citas verificables y despliega agentes autónomos conectados a cualquier modelo LLM, sin fricción ni vendor lock-in.
+          <p class="hero__subtitle reveal-hero" style="--delay: 0.42s">
+            Design visual workflows, connect verifiable RAG knowledge bases, and ship autonomous agents across any LLM model with zero vendor lock-in.
           </p>
 
           <div class="hero__actions reveal-hero" style="--delay: 0.5s">
             <button type="button" class="btn btn--primary btn--lg" data-open-studio>
-              <span data-i18n="hero.ctaPrimary">Abrir Studio</span>
+              <span>Launch Studio</span>
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14"></path>
                 <path d="m12 5 7 7-7 7"></path>
@@ -183,7 +172,7 @@
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polygon points="6 3 20 12 6 21 6 3"></polygon>
               </svg>
-              <span data-i18n="hero.ctaSecondary">Simular Pipeline</span>
+              <span>Run Pipeline Sim</span>
             </a>
           </div>
         </div>
@@ -192,7 +181,6 @@
         <div class="hero__stage reveal-hero" style="--delay: 0.45s">
           <div class="hero__stage-glow" aria-hidden="true"></div>
 
-          <!-- Floating Parallax Telemetry Chips -->
           <div class="telemetry-chip telemetry-chip--tl" data-parallax="18">
             <span class="telemetry-chip__dot telemetry-chip__dot--cyan"></span>
             <div class="telemetry-chip__text">
@@ -256,25 +244,25 @@
             <div class="metric-item__value">
               <span class="count-up" data-target="6" data-suffix="">0</span>
             </div>
-            <div class="metric-item__label" data-i18n="metrics.m1">Módulos Integrados</div>
+            <div class="metric-item__label">Integrated Modules</div>
           </div>
           <div class="metric-item">
             <div class="metric-item__value">
               <span class="count-up" data-target="100" data-suffix="+">0</span>
             </div>
-            <div class="metric-item__label" data-i18n="metrics.m2">Modelos LLM Compatibles</div>
+            <div class="metric-item__label">Supported LLM Models</div>
           </div>
           <div class="metric-item">
             <div class="metric-item__value">
               <span class="metric-item__prefix">&lt; </span><span class="count-up" data-target="5" data-suffix=" min">0</span>
             </div>
-            <div class="metric-item__label" data-i18n="metrics.m3">Despliegue en Producción</div>
+            <div class="metric-item__label">Production Deployment</div>
           </div>
           <div class="metric-item">
             <div class="metric-item__value">
               <span class="count-up" data-target="100" data-suffix="%">0</span>
             </div>
-            <div class="metric-item__label" data-i18n="metrics.m4">Open-Source y Self-Hosted</div>
+            <div class="metric-item__label">Open-Source &amp; Self-Hosted</div>
           </div>
         </div>
       </div>
@@ -284,17 +272,16 @@
     <section class="section showcase" id="modulos">
       <div class="container">
         <div class="section-head" data-reveal="fade-up">
-          <span class="section-eyebrow" data-i18n="modules.eyebrow">01 · SUITE INTERACTIVA</span>
-          <h2 class="section-title" data-i18n="modules.title">Seis motores especializados. Un solo estudio visual.</h2>
-          <p class="section-desc" data-i18n="modules.desc">
-            Cambia entre cada módulo para inspeccionar la interfaz real de Lumio. Haz clic en cualquier captura para abrirla en alta resolución.
+          <span class="section-eyebrow">01 · INTERACTIVE SUITE</span>
+          <h2 class="section-title">Six specialized engines. One unified visual studio.</h2>
+          <p class="section-desc">
+            Switch between modules to inspect Lumio’s real interface. Click any capture to expand it in full HD.
           </p>
         </div>
 
-        <!-- Tabs + Auto-Advance Controls -->
         <div class="showcase-controls" data-reveal="fade-up">
           <div class="module-tabs-wrap">
-            <div class="module-tabs" role="tablist" aria-label="Módulos de Lumio" id="module-tabs">
+            <div class="module-tabs" role="tablist" aria-label="Lumio modules" id="module-tabs">
               <div class="module-tabs__slider" id="module-tabs-slider" aria-hidden="true"></div>
               <button type="button" class="module-tab is-active" role="tab" aria-selected="true" data-module="workflow">
                 <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -351,24 +338,23 @@
 
           <button type="button" class="autoplay-toggle is-playing" id="autoplay-toggle" aria-pressed="true">
             <span class="autoplay-toggle__dot"></span>
-            <span id="autoplay-label" data-i18n="modules.autoplayOn">Auto-avance: Activo</span>
+            <span id="autoplay-label">Auto-advance: On</span>
           </button>
         </div>
 
-        <!-- Chromatic Morphing Showcase Stage -->
         <div class="showcase-stage" id="showcase-stage" data-accent="violet" data-reveal="scale-in">
           <div class="showcase-stage__aura" aria-hidden="true"></div>
 
           <div class="showcase-stage__info">
             <div class="showcase-stage__badge" id="module-badge">WORKFLOW STUDIO</div>
-            <h3 class="showcase-stage__title" id="module-title">Automatización visual sin fricción</h3>
+            <h3 class="showcase-stage__title" id="module-title">Frictionless visual automation</h3>
             <p class="showcase-stage__desc" id="module-desc">
-              Conecta disparadores, ramas condicionales, llamadas HTTP y modelos LLM en un lienzo de alta precisión. Depura cada nodo en tiempo real y publica como API con un clic.
+              Connect triggers, conditional branches, HTTP requests, and LLM nodes on a precision canvas. Debug every node live and publish as an API in one click.
             </p>
 
             <div class="showcase-stage__tags" id="module-tags">
-              <span class="proof-tag">Lienzo Drag &amp; Drop</span>
-              <span class="proof-tag">Ramas Condicionales</span>
+              <span class="proof-tag">Drag &amp; Drop Canvas</span>
+              <span class="proof-tag">Conditional Branching</span>
               <span class="proof-tag">Webhooks &amp; REST</span>
             </div>
 
@@ -383,19 +369,19 @@
                   <line x1="21" x2="14" y1="3" y2="10"></line>
                   <line x1="3" x2="10" y1="21" y2="14"></line>
                 </svg>
-                <span data-i18n="modules.expand">Ampliar HD</span>
+                <span>Expand HD</span>
               </button>
             </div>
           </div>
 
           <div class="showcase-stage__visual">
-            <button type="button" class="screenshot-frame" id="showcase-img-trigger" aria-label="Ampliar captura de pantalla">
+            <button type="button" class="screenshot-frame" id="showcase-img-trigger" aria-label="Expand screenshot">
               <div class="window-chrome window-chrome--compact">
                 <div class="window-chrome__dots" aria-hidden="true">
                   <span></span><span></span><span></span>
                 </div>
                 <span class="window-chrome__path" id="module-url">lumio.ai / studio / workflow</span>
-                <span class="window-chrome__zoom-hint" data-i18n="modules.zoomHint">Clic para ampliar</span>
+                <span class="window-chrome__zoom-hint">Click to expand</span>
               </div>
               <div class="screenshot-frame__viewport">
                 <img
@@ -417,10 +403,10 @@
     <section class="section pipeline-section" id="como-funciona">
       <div class="container">
         <div class="section-head" data-reveal="fade-up">
-          <span class="section-eyebrow" data-i18n="pipeline.eyebrow">02 · MOTOR DE EJECUCIÓN EN VIVO</span>
-          <h2 class="section-title" data-i18n="pipeline.title">Cómo funciona Lumio en cada milisegundo.</h2>
-          <p class="section-desc" data-i18n="pipeline.desc">
-            Observa cómo viaja una solicitud real desde el evento de entrada hasta la ejecución autónoma y la entrega verificada en tu CRM o API.
+          <span class="section-eyebrow">02 · LIVE EXECUTION ENGINE</span>
+          <h2 class="section-title">How Lumio executes down to the millisecond.</h2>
+          <p class="section-desc">
+            Watch a live request travel from inbound trigger through hybrid retrieval and agent reasoning to verified CRM or API delivery.
           </p>
         </div>
 
@@ -428,21 +414,19 @@
           <div class="pipeline-toolbar">
             <div class="pipeline-status">
               <span class="status-led" id="sim-status-led"></span>
-              <span class="pipeline-status__text" id="sim-status-text" data-i18n="pipeline.ready">Listo para simular · 4 nodos conectados</span>
+              <span class="pipeline-status__text" id="sim-status-text">Ready to simulate · 4 connected nodes</span>
             </div>
             <div class="pipeline-toolbar__actions">
               <button type="button" class="btn btn--primary" id="run-sim-btn">
                 <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polygon points="6 3 20 12 6 21 6 3"></polygon>
                 </svg>
-                <span id="run-sim-label" data-i18n="pipeline.runBtn">Simular Ejecución</span>
+                <span id="run-sim-label">Run Simulation</span>
               </button>
             </div>
           </div>
 
-          <!-- Interactive Node Graph -->
           <div class="pipeline-graph" id="pipeline-graph">
-            <!-- SVG Connectors with Animated Glowing Light Packets (Desktop) -->
             <svg class="pipeline-svg" viewBox="0 0 1000 180" preserveAspectRatio="none" aria-hidden="true">
               <defs>
                 <linearGradient id="pipe-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -466,17 +450,14 @@
                 </filter>
               </defs>
 
-              <!-- Base paths -->
               <path id="conn-1" class="pipe-path" d="M 195 90 C 245 90, 255 90, 305 90" stroke="url(#pipe-grad-1)" />
               <path id="conn-2" class="pipe-path" d="M 445 90 C 495 90, 505 90, 555 90" stroke="url(#pipe-grad-2)" />
               <path id="conn-3" class="pipe-path" d="M 695 90 C 745 90, 755 90, 805 90" stroke="url(#pipe-grad-3)" />
 
-              <!-- Animated energy dashes -->
               <path class="pipe-energy" id="energy-1" d="M 195 90 C 245 90, 255 90, 305 90" stroke="url(#pipe-grad-1)" />
               <path class="pipe-energy" id="energy-2" d="M 445 90 C 495 90, 505 90, 555 90" stroke="url(#pipe-grad-2)" />
               <path class="pipe-energy" id="energy-3" d="M 695 90 C 745 90, 755 90, 805 90" stroke="url(#pipe-grad-3)" />
 
-              <!-- Glowing travelling light packets -->
               <circle class="pipe-packet" id="packet-1" r="5" fill="#7C5CFF" filter="url(#packet-glow)">
                 <animateMotion dur="2.4s" repeatCount="indefinite" path="M 195 90 C 245 90, 255 90, 305 90" />
               </circle>
@@ -488,7 +469,6 @@
               </circle>
             </svg>
 
-            <!-- 4 Interactive Nodes -->
             <div class="pipeline-nodes">
               <article class="pipe-node" data-step="0" id="pipe-node-0">
                 <div class="pipe-node__head">
@@ -500,8 +480,8 @@
                   <span class="pipe-node__latency" id="node-lat-0">14ms</span>
                 </div>
                 <span class="pipe-node__tag">01 · TRIGGER</span>
-                <h3 class="pipe-node__title" data-i18n="pipeline.n1Title">Trigger / Input</h3>
-                <p class="pipe-node__desc" data-i18n="pipeline.n1Desc">Webhook, chat omnicanal o evento de negocio normalizado.</p>
+                <h3 class="pipe-node__title">Trigger / Input</h3>
+                <p class="pipe-node__desc">Webhook, omnichannel chat, or normalized business event.</p>
               </article>
 
               <article class="pipe-node" data-step="1" id="pipe-node-1">
@@ -516,8 +496,8 @@
                   <span class="pipe-node__latency" id="node-lat-1">68ms</span>
                 </div>
                 <span class="pipe-node__tag">02 · RETRIEVAL</span>
-                <h3 class="pipe-node__title" data-i18n="pipeline.n2Title">RAG Knowledge</h3>
-                <p class="pipe-node__desc" data-i18n="pipeline.n2Desc">Búsqueda híbrida vectorial + BM25 con reranking y citas.</p>
+                <h3 class="pipe-node__title">RAG Knowledge</h3>
+                <p class="pipe-node__desc">Hybrid vector + BM25 retrieval with reranking and citations.</p>
               </article>
 
               <article class="pipe-node" data-step="2" id="pipe-node-2">
@@ -532,8 +512,8 @@
                   <span class="pipe-node__latency" id="node-lat-2">214ms</span>
                 </div>
                 <span class="pipe-node__tag">03 · REASONING</span>
-                <h3 class="pipe-node__title" data-i18n="pipeline.n3Title">AI Agent / LLM</h3>
-                <p class="pipe-node__desc" data-i18n="pipeline.n3Desc">Razonamiento multi-paso con herramientas en sandbox.</p>
+                <h3 class="pipe-node__title">AI Agent / LLM</h3>
+                <p class="pipe-node__desc">Multi-step reasoning with sandboxed tool execution.</p>
               </article>
 
               <article class="pipe-node" data-step="3" id="pipe-node-3">
@@ -547,13 +527,12 @@
                   <span class="pipe-node__latency" id="node-lat-3">34ms</span>
                 </div>
                 <span class="pipe-node__tag">04 · DELIVERY</span>
-                <h3 class="pipe-node__title" data-i18n="pipeline.n4Title">CRM / API Output</h3>
-                <p class="pipe-node__desc" data-i18n="pipeline.n4Desc">Respuesta JSON estructurada, webhook y traza auditada.</p>
+                <h3 class="pipe-node__title">CRM / API Output</h3>
+                <p class="pipe-node__desc">Structured JSON payload, webhook push, and audited trace.</p>
               </article>
             </div>
           </div>
 
-          <!-- Live Step-by-Step Telemetry Console -->
           <div class="pipeline-console" aria-live="polite">
             <div class="pipeline-console__head">
               <span class="pipeline-console__title">LIVE EXECUTION TRACE</span>
@@ -562,7 +541,7 @@
             <div class="pipeline-console__logs" id="sim-logs">
               <div class="log-line is-muted">
                 <span class="log-line__ts">[00:00.000]</span>
-                <span class="log-line__msg" data-i18n="pipeline.consoleIdle">Presiona "Simular Ejecución" para ver la traza de latencia paso a paso.</span>
+                <span class="log-line__msg">Press "Run Simulation" to inspect step-by-step latency telemetry.</span>
               </div>
             </div>
           </div>
@@ -574,15 +553,14 @@
     <section class="section capabilities" id="capacidades">
       <div class="container">
         <div class="section-head" data-reveal="fade-up">
-          <span class="section-eyebrow" data-i18n="bento.eyebrow">03 · CAPACIDADES DE PRODUCCIÓN</span>
-          <h2 class="section-title" data-i18n="bento.title">Ingeniería de precisión para equipos que exigen control total.</h2>
-          <p class="section-desc" data-i18n="bento.desc">
-            Cada capa de Lumio está diseñada para pasar del prototipo a millones de ejecuciones con observabilidad, seguridad y libertad de infraestructura.
+          <span class="section-eyebrow">03 · PRODUCTION CAPABILITIES</span>
+          <h2 class="section-title">Precision engineering for teams demanding full control.</h2>
+          <p class="section-desc">
+            Every layer of Lumio is engineered to scale from rapid prototype to millions of runs with observability, security, and infrastructure freedom.
           </p>
         </div>
 
         <div class="bento-grid">
-          <!-- Card 1 (Wide) -->
           <article class="bento-card bento-card--wide spotlight-card" data-reveal="fade-up" style="--stagger: 0s">
             <div class="bento-card__icon bento-card__icon--violet">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -590,9 +568,9 @@
               </svg>
             </div>
             <div class="bento-card__meta">LLMOps · TRACEABILITY</div>
-            <h3 class="bento-card__title" data-i18n="bento.c1Title">LLMOps y Observabilidad en Tiempo Real</h3>
-            <p class="bento-card__desc" data-i18n="bento.c1Desc">
-              Inspecciona cada prompt, consumo de tokens, latencia por nodo y tasa de acierto. Versiona flujos y ejecuta evaluaciones continuas sin salir del estudio.
+            <h3 class="bento-card__title">Real-Time LLMOps &amp; Observability</h3>
+            <p class="bento-card__desc">
+              Inspect every prompt, token cost, per-node latency, and accuracy metric. Version workflows and run continuous evaluations right inside Studio.
             </p>
             <div class="bento-card__chips">
               <span class="mini-chip">Token Metering</span>
@@ -601,7 +579,6 @@
             </div>
           </article>
 
-          <!-- Card 2 -->
           <article class="bento-card spotlight-card" data-reveal="fade-up" style="--stagger: 0.08s">
             <div class="bento-card__icon bento-card__icon--indigo">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -614,13 +591,12 @@
               </svg>
             </div>
             <div class="bento-card__meta">MODEL AGNOSTIC</div>
-            <h3 class="bento-card__title" data-i18n="bento.c2Title">Multi-LLM sin Ataduras</h3>
-            <p class="bento-card__desc" data-i18n="bento.c2Desc">
-              Orquesta OpenAI, Anthropic, Gemini, Llama, Mistral o modelos locales vía Ollama y vLLM con balanceo y fallback automático.
+            <h3 class="bento-card__title">Model-Agnostic Multi-LLM</h3>
+            <p class="bento-card__desc">
+              Orchestrate OpenAI, Anthropic, Gemini, Llama, Mistral, or local models via Ollama and vLLM with routing and automatic fallbacks.
             </p>
           </article>
 
-          <!-- Card 3 -->
           <article class="bento-card spotlight-card" data-reveal="fade-up" style="--stagger: 0.14s">
             <div class="bento-card__icon bento-card__icon--cyan">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -629,13 +605,12 @@
               </svg>
             </div>
             <div class="bento-card__meta">ISOLATED RUNTIME</div>
-            <h3 class="bento-card__title" data-i18n="bento.c3Title">Agentes en Sandbox (Go + Python)</h3>
-            <p class="bento-card__desc" data-i18n="bento.c3Desc">
-              Ejecución aislada de código Python y Node en entornos seguros de alta velocidad para herramientas personalizadas y cálculos complejos.
+            <h3 class="bento-card__title">Sandboxed Agents (Go + Python)</h3>
+            <p class="bento-card__desc">
+              Isolated, high-speed Python and Node execution sandboxes for custom tools, data transformations, and complex business logic.
             </p>
           </article>
 
-          <!-- Card 4 -->
           <article class="bento-card spotlight-card" data-reveal="fade-up" style="--stagger: 0.18s">
             <div class="bento-card__icon bento-card__icon--emerald">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -644,13 +619,12 @@
               </svg>
             </div>
             <div class="bento-card__meta">VERIFIED KNOWLEDGE</div>
-            <h3 class="bento-card__title" data-i18n="bento.c4Title">RAG Híbrido con Citas Exactas</h3>
-            <p class="bento-card__desc" data-i18n="bento.c4Desc">
-              Ingesta PDFs, Notion, bases SQL y documentos corporativos con fragmentación inteligente, búsqueda híbrida y atribución exacta de fuente.
+            <h3 class="bento-card__title">Hybrid RAG with Exact Citations</h3>
+            <p class="bento-card__desc">
+              Ingest PDFs, Notion, SQL databases, and enterprise docs with smart chunking, hybrid retrieval, and exact source attribution.
             </p>
           </article>
 
-          <!-- Card 5 (Wide) -->
           <article class="bento-card bento-card--wide spotlight-card" data-reveal="fade-up" style="--stagger: 0.24s">
             <div class="bento-card__icon bento-card__icon--amber">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -659,9 +633,9 @@
               </svg>
             </div>
             <div class="bento-card__meta">BACKEND-AS-A-SERVICE</div>
-            <h3 class="bento-card__title" data-i18n="bento.c5Title">API REST Instantánea y SDKs Nativos</h3>
-            <p class="bento-card__desc" data-i18n="bento.c5Desc">
-              Cada flujo publicado expone endpoints REST con streaming SSE, autenticación por API Key y SDKs listos para Node.js, Python y PHP.
+            <h3 class="bento-card__title">Instant REST API &amp; Native SDKs</h3>
+            <p class="bento-card__desc">
+              Every published workflow exposes SSE-streaming REST endpoints, API key auth, and ready-to-use Node.js, Python, and PHP SDKs.
             </p>
             <div class="bento-card__chips">
               <span class="mini-chip">REST + SSE</span>
@@ -678,10 +652,10 @@
       <div class="container">
         <div class="arch-panel spotlight-card" data-reveal="scale-in">
           <div class="arch-panel__copy">
-            <span class="section-eyebrow" data-i18n="arch.eyebrow">04 · ARQUITECTURA SOBERANA</span>
-            <h2 class="section-title section-title--left" data-i18n="arch.title">Despliega en tu nube, Docker o servidor privado en minutos.</h2>
-            <p class="section-desc section-desc--left" data-i18n="arch.desc">
-              Mantén el 100% de la soberanía sobre tus prompts, documentos y datos de clientes. Lumio escala horizontalmente desde un contenedor local hasta clusters empresariales.
+            <span class="section-eyebrow">04 · SOVEREIGN ARCHITECTURE</span>
+            <h2 class="section-title section-title--left">Deploy on your cloud, Docker, or private servers in minutes.</h2>
+            <p class="section-desc section-desc--left">
+              Keep 100% ownership over your prompts, documents, and customer data. Lumio scales horizontally from a local container to enterprise clusters.
             </p>
 
             <ul class="arch-list">
@@ -689,19 +663,19 @@
                 <svg class="icon icon--cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span data-i18n="arch.li1">Docker Compose &amp; Kubernetes Helm Charts listos para producción</span>
+                <span>Production-ready Docker Compose &amp; Kubernetes Helm Charts</span>
               </li>
               <li>
                 <svg class="icon icon--cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span data-i18n="arch.li2">Control de acceso por roles (RBAC), auditoría y cifrado de credenciales</span>
+                <span>Role-based access control (RBAC), audit trails, and encrypted secrets</span>
               </li>
               <li>
                 <svg class="icon icon--cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span data-i18n="arch.li3">Compatible con PostgreSQL, Redis, Qdrant, Weaviate y Milvus</span>
+                <span>Compatible with PostgreSQL, Redis, Qdrant, Weaviate, and Milvus</span>
               </li>
             </ul>
           </div>
@@ -714,7 +688,7 @@
               <span class="window-chrome__path">bash — lumio-deploy</span>
               <span class="window-chrome__badge">DOCKER</span>
             </div>
-            <pre class="arch-code"><code><span class="code-comment"># 1. Clona e inicia Lumio Studio en menos de 5 minutos</span>
+            <pre class="arch-code"><code><span class="code-comment"># 1. Clone and boot Lumio Studio in under 5 minutes</span>
 <span class="code-cmd">git clone</span> https://github.com/lumio-ai/lumio.git
 <span class="code-cmd">cd</span> lumio/docker &amp;&amp; <span class="code-cmd">cp</span> .env.example .env
 <span class="code-cmd">docker compose up</span> -d
@@ -734,22 +708,22 @@
           <div class="cta-banner__glow" aria-hidden="true"></div>
           <span class="eyebrow-pill">
             <span class="pulse-dot"></span>
-            <span data-i18n="cta.eyebrow">LISTO PARA TRANSFORMAR TU OPERACIÓN</span>
+            <span>READY TO TRANSFORM YOUR OPERATIONS</span>
           </span>
-          <h2 class="cta-banner__title" data-i18n="cta.title">Construye tu primer agente de IA en producción hoy mismo.</h2>
-          <p class="cta-banner__desc" data-i18n="cta.desc">
-            Únete a los equipos de ingeniería y negocios que orquestan automatizaciones inteligentes con claridad, velocidad y control absoluto.
+          <h2 class="cta-banner__title">Ship your first production AI agent today.</h2>
+          <p class="cta-banner__desc">
+            Join engineering and operations teams orchestrating intelligent automation with clarity, speed, and absolute control.
           </p>
           <div class="cta-banner__actions">
             <button type="button" class="btn btn--primary btn--lg" data-open-studio>
-              <span data-i18n="cta.primary">Abrir Studio</span>
+              <span>Launch Studio</span>
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14"></path>
                 <path d="m12 5 7 7-7 7"></path>
               </svg>
             </button>
             <a href="#como-funciona" class="btn btn--ghost btn--lg">
-              <span data-i18n="cta.secondary">Probar Simulador</span>
+              <span>Try Simulator</span>
             </a>
           </div>
         </div>
@@ -771,33 +745,33 @@
             width="132"
             height="36"
           />
-          <p class="footer__tagline" data-i18n="footer.tagline">
-            Plataforma open-source de orquestación de IA, agentes autónomos y flujos RAG de grado empresarial.
+          <p class="footer__tagline">
+            Open-source AI orchestration platform for autonomous agents, visual workflows, and enterprise RAG.
           </p>
         </div>
 
         <div class="footer__links">
           <div class="footer__col">
-            <h4 data-i18n="footer.col1">Plataforma</h4>
+            <h4>Platform</h4>
             <a href="#modulos">Workflow</a>
             <a href="#modulos">Chatflow &amp; Chatbot</a>
             <a href="#modulos">AI Agents</a>
             <a href="#modulos">RAG Pipeline</a>
           </div>
           <div class="footer__col">
-            <h4 data-i18n="footer.col2">Ingeniería</h4>
-            <a href="#como-funciona" data-i18n="nav.how">Cómo Funciona</a>
-            <a href="#capacidades" data-i18n="nav.capabilities">Capacidades</a>
-            <a href="#arquitectura" data-i18n="nav.architecture">Arquitectura</a>
+            <h4>Engineering</h4>
+            <a href="#como-funciona">How It Works</a>
+            <a href="#capacidades">Capabilities</a>
+            <a href="#arquitectura">Architecture</a>
           </div>
         </div>
       </div>
 
       <div class="footer__meta">
-        <span>© 2026 LUMIO AI Studio. <span data-i18n="footer.rights">Todos los derechos reservados.</span></span>
+        <span>© 2026 LUMIO AI Studio. All rights reserved.</span>
         <span class="footer__status">
           <span class="pulse-dot"></span>
-          <span data-i18n="footer.status">Todos los sistemas operativos</span>
+          <span>All systems operational</span>
         </span>
       </div>
 
@@ -819,9 +793,9 @@
     <div class="studio__backdrop-mobile" id="studio-sidebar-backdrop"></div>
 
     <!-- Left Sidebar (Collapsible Drawer on Mobile) -->
-    <aside class="studio-sidebar" id="studio-sidebar" aria-label="Navegación de Lumio Studio">
+    <aside class="studio-sidebar" id="studio-sidebar" aria-label="Lumio Studio navigation">
       <div class="studio-sidebar__head">
-        <button type="button" class="studio-brand-btn" id="studio-brand-home" aria-label="Volver a Landing">
+        <button type="button" class="studio-brand-btn" id="studio-brand-home" aria-label="Back to Landing">
           <img
             src="./logo/lumio-logo.svg"
             data-logo-dark="./logo/lumio-logo.svg"
@@ -832,7 +806,7 @@
             height="32"
           />
         </button>
-        <button type="button" class="control-pill control-pill--icon studio-sidebar__close" id="studio-sidebar-close" aria-label="Cerrar menú lateral">
+        <button type="button" class="control-pill control-pill--icon studio-sidebar__close" id="studio-sidebar-close" aria-label="Close sidebar">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 6 6 18"></path>
             <path d="m6 6 12 12"></path>
@@ -840,7 +814,7 @@
         </button>
       </div>
 
-      <nav class="studio-nav" role="tablist" aria-label="Vistas del Dashboard">
+      <nav class="studio-nav" role="tablist" aria-label="Dashboard views">
         <button type="button" class="studio-nav__item is-active" role="tab" aria-selected="true" data-studio-tab="overview">
           <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect width="7" height="7" x="3" y="3" rx="1"></rect>
@@ -848,7 +822,7 @@
             <rect width="7" height="7" x="14" y="14" rx="1"></rect>
             <rect width="7" height="7" x="3" y="14" rx="1"></rect>
           </svg>
-          <span data-i18n="studio.nav.overview">Apps &amp; Overview</span>
+          <span>Apps &amp; Overview</span>
         </button>
 
         <button type="button" class="studio-nav__item" role="tab" aria-selected="false" data-studio-tab="workflow">
@@ -857,7 +831,7 @@
             <path d="M7 11v4a2 2 0 0 0 2 2h4"></path>
             <rect width="8" height="8" x="13" y="13" rx="2"></rect>
           </svg>
-          <span data-i18n="studio.nav.workflow">Workflow Canvas</span>
+          <span>Workflow Canvas</span>
         </button>
 
         <button type="button" class="studio-nav__item" role="tab" aria-selected="false" data-studio-tab="chatflow">
@@ -866,7 +840,7 @@
             <path d="M8 10h8"></path>
             <path d="M8 14h4"></path>
           </svg>
-          <span data-i18n="studio.nav.chatflow">Chatflow Sandbox</span>
+          <span>Chatflow Sandbox</span>
         </button>
 
         <button type="button" class="studio-nav__item" role="tab" aria-selected="false" data-studio-tab="knowledge">
@@ -875,15 +849,15 @@
             <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
             <path d="M3 12A9 3 0 0 0 21 12"></path>
           </svg>
-          <span data-i18n="studio.nav.knowledge">Knowledge RAG</span>
+          <span>Knowledge RAG</span>
         </button>
 
         <button type="button" class="studio-nav__item" role="tab" aria-selected="false" data-studio-tab="logs">
           <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
           </svg>
-          <span data-i18n="studio.nav.logs">LLMOps Logs</span>
-          <span class="studio-nav__count" id="studio-logs-count">4</span>
+          <span>LLMOps Logs</span>
+          <span class="studio-nav__count" id="studio-logs-count">10</span>
         </button>
       </nav>
 
@@ -892,7 +866,7 @@
           <span class="pulse-dot"></span>
           <div class="workspace-pill__text">
             <strong>Lumio Workspace</strong>
-            <span data-i18n="studio.status">Self-Hosted Demo · Ready</span>
+            <span>Self-Hosted Demo · Ready</span>
           </div>
         </div>
         <button type="button" class="btn btn--ghost btn--sm btn--full studio-exit-sidebar" data-close-studio>
@@ -900,7 +874,7 @@
             <path d="m12 19-7-7 7-7"></path>
             <path d="M19 12H5"></path>
           </svg>
-          <span data-i18n="studio.backLanding">Volver a Landing</span>
+          <span>Back to Landing</span>
         </button>
       </div>
     </aside>
@@ -910,7 +884,7 @@
       <!-- Studio Topbar -->
       <header class="studio-topbar">
         <div class="studio-topbar__left">
-          <button type="button" class="control-pill control-pill--icon studio-mobile-menu" id="studio-sidebar-open" aria-label="Abrir navegación del estudio">
+          <button type="button" class="control-pill control-pill--icon studio-mobile-menu" id="studio-sidebar-open" aria-label="Open studio navigation">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="4" x2="20" y1="12" y2="12"></line>
               <line x1="4" x2="20" y1="6" y2="6"></line>
@@ -920,22 +894,13 @@
           <div class="studio-breadcrumb">
             <span class="studio-breadcrumb__root">LUMIO STUDIO</span>
             <span class="studio-breadcrumb__sep">/</span>
-            <strong id="studio-topbar-title" data-i18n="studio.nav.overview">Apps &amp; Overview</strong>
+            <strong id="studio-topbar-title">Apps &amp; Overview</strong>
             <span class="studio-active-app" id="studio-active-app-pill">Support Triage Workflow</span>
           </div>
         </div>
 
         <div class="studio-topbar__right">
-          <button type="button" class="control-pill" id="studio-lang-toggle" aria-label="Cambiar idioma">
-            <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"></circle>
-              <path d="M2 12h20"></path>
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-            </svg>
-            <span class="lang-sync-label">ES</span>
-          </button>
-
-          <button type="button" class="control-pill control-pill--icon" id="studio-theme-toggle" aria-label="Cambiar tema">
+          <button type="button" class="control-pill control-pill--icon" id="studio-theme-toggle" aria-label="Toggle light or dark theme">
             <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"></circle>
               <path d="M12 2v2"></path><path d="M12 20v2"></path>
@@ -964,24 +929,24 @@
         <div class="studio-view is-active" data-studio-view="overview">
           <div class="studio-kpi-grid">
             <article class="kpi-card">
-              <span class="kpi-card__label" data-i18n="studio.kpi.apps">Apps Activas</span>
+              <span class="kpi-card__label">Active Apps</span>
               <strong class="kpi-card__val" id="kpi-active-apps">6</strong>
-              <span class="kpi-card__trend kpi-card__trend--up">+2 esta semana</span>
+              <span class="kpi-card__trend kpi-card__trend--up">+2 this week</span>
             </article>
             <article class="kpi-card">
-              <span class="kpi-card__label" data-i18n="studio.kpi.runs">Ejecuciones (24h)</span>
+              <span class="kpi-card__label">Executions (24h)</span>
               <strong class="kpi-card__val" id="kpi-runs-24h">14,820</strong>
-              <span class="kpi-card__trend kpi-card__trend--up">+18.4% vs ayer</span>
+              <span class="kpi-card__trend kpi-card__trend--up">+18.4% vs yesterday</span>
             </article>
             <article class="kpi-card">
-              <span class="kpi-card__label" data-i18n="studio.kpi.latency">Latencia Promedio</span>
+              <span class="kpi-card__label">Avg Latency</span>
               <strong class="kpi-card__val">420ms</strong>
               <span class="kpi-card__trend kpi-card__trend--cyan">P95: 680ms</span>
             </article>
             <article class="kpi-card">
-              <span class="kpi-card__label" data-i18n="studio.kpi.success">Tasa de Éxito</span>
+              <span class="kpi-card__label">Success Rate</span>
               <strong class="kpi-card__val">99.8%</strong>
-              <span class="kpi-card__trend kpi-card__trend--up">SLA Óptimo</span>
+              <span class="kpi-card__trend kpi-card__trend--up">Optimal SLA</span>
             </article>
           </div>
 
@@ -991,11 +956,11 @@
                 <circle cx="11" cy="11" r="8"></circle>
                 <path d="m21 21-4.3-4.3"></path>
               </svg>
-              <input type="search" id="studio-app-search" placeholder="Buscar workflows, agentes o pipelines..." aria-label="Buscar aplicaciones" />
+              <input type="search" id="studio-app-search" placeholder="Search workflows, agents, or RAG pipelines..." aria-label="Search applications" />
             </div>
 
-            <div class="studio-filters" id="studio-app-filters" role="group" aria-label="Filtrar por tipo">
-              <button type="button" class="filter-pill is-active" data-filter="all" data-i18n="studio.filter.all">Todos</button>
+            <div class="studio-filters" id="studio-app-filters" role="group" aria-label="Filter by type">
+              <button type="button" class="filter-pill is-active" data-filter="all">All</button>
               <button type="button" class="filter-pill" data-filter="Workflow">Workflow</button>
               <button type="button" class="filter-pill" data-filter="Chatflow">Chatflow</button>
               <button type="button" class="filter-pill" data-filter="Agent">Agent</button>
@@ -1007,7 +972,7 @@
                 <path d="M5 12h14"></path>
                 <path d="M12 5v14"></path>
               </svg>
-              <span data-i18n="studio.newApp">Nueva App</span>
+              <span>New App</span>
             </button>
           </div>
 
@@ -1019,13 +984,13 @@
           <div class="wf-header">
             <div>
               <h2 class="wf-header__title" id="wf-current-app-title">Support Triage Workflow</h2>
-              <p class="wf-header__sub" data-i18n="studio.wf.sub">Haz clic en cualquier nodo para editar su modelo, temperatura y prompt en vivo.</p>
+              <p class="wf-header__sub">Click any node to inspect and edit its model, temperature, and live system prompt.</p>
             </div>
             <button type="button" class="btn btn--primary" id="wf-run-btn">
               <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polygon points="6 3 20 12 6 21 6 3"></polygon>
               </svg>
-              <span id="wf-run-label" data-i18n="studio.wf.run">Ejecutar Flujo</span>
+              <span id="wf-run-label">Run Flow</span>
             </button>
           </div>
 
@@ -1077,25 +1042,25 @@
 
               <div class="wf-output-box">
                 <div class="wf-output-box__head">
-                  <span data-i18n="studio.wf.outputTitle">RESULTADO JSON EN VIVO</span>
+                  <span>LIVE JSON OUTPUT</span>
                   <span id="wf-output-meta" class="wf-output-box__meta">READY</span>
                 </div>
                 <pre class="wf-output-code" id="wf-output-json"><code>{
   "status": "ready",
-  "hint": "Presiona 'Ejecutar Flujo' para simular la ejecución completa del grafo."
+  "hint": "Press 'Run Flow' to execute the full graph and inspect structured output."
 }</code></pre>
               </div>
             </div>
 
             <!-- Right Inspector Panel -->
-            <aside class="wf-inspector" aria-label="Inspector de Nodo">
+            <aside class="wf-inspector" aria-label="Node Inspector">
               <div class="wf-inspector__head">
-                <span class="wf-inspector__kicker" data-i18n="studio.wf.inspector">INSPECTOR DE NODO</span>
+                <span class="wf-inspector__kicker">NODE INSPECTOR</span>
                 <h3 id="inspector-node-title">Webhook / Inbound Event</h3>
               </div>
 
               <div class="wf-field">
-                <label for="inspector-model" data-i18n="studio.wf.model">Modelo LLM</label>
+                <label for="inspector-model">LLM Model</label>
                 <select id="inspector-model" class="studio-input">
                   <option value="GPT-4o">GPT-4o (OpenAI)</option>
                   <option value="Claude 3.7 Sonnet">Claude 3.7 Sonnet (Anthropic)</option>
@@ -1106,19 +1071,19 @@
 
               <div class="wf-field">
                 <div class="wf-field__row">
-                  <label for="inspector-temp" data-i18n="studio.wf.temp">Temperatura</label>
+                  <label for="inspector-temp">Temperature</label>
                   <span id="inspector-temp-val" class="wf-field__val">0.2</span>
                 </div>
                 <input type="range" id="inspector-temp" min="0" max="1" step="0.1" value="0.2" class="studio-range" />
               </div>
 
               <div class="wf-field">
-                <label for="inspector-prompt" data-i18n="studio.wf.prompt">System Prompt / Configuración</label>
+                <label for="inspector-prompt">System Prompt / Config</label>
                 <textarea id="inspector-prompt" rows="6" class="studio-input studio-textarea"></textarea>
               </div>
 
-              <div class="wf-inspector__note" id="inspector-saved-note" data-i18n="studio.wf.autosave">
-                Cambios sincronizados automáticamente en el lienzo.
+              <div class="wf-inspector__note" id="inspector-saved-note">
+                Changes synced automatically to canvas.
               </div>
             </aside>
           </div>
@@ -1129,24 +1094,24 @@
           <div class="chat-shell">
             <div class="chat-shell__head">
               <div>
-                <h2 class="wf-header__title" data-i18n="studio.chat.title">Chatflow &amp; Agent Sandbox</h2>
-                <p class="wf-header__sub" data-i18n="studio.chat.sub">Prueba respuestas en tiempo real con citas verificables de tu base RAG y métricas de tokens.</p>
+                <h2 class="wf-header__title">Chatflow &amp; Agent Sandbox</h2>
+                <p class="wf-header__sub">Test live responses with verifiable RAG citations, latency telemetry, and token counts.</p>
               </div>
               <span class="window-chrome__badge">RAG + AGENT LIVE</span>
             </div>
 
             <div class="chat-quick-prompts" id="chat-quick-prompts">
-              <button type="button" class="quick-prompt-chip" data-prompt-idx="0" data-i18n="studio.chat.p1">¿Cuál es el SLA de respuesta para planes empresariales?</button>
-              <button type="button" class="quick-prompt-chip" data-prompt-idx="1" data-i18n="studio.chat.p2">Resume el proceso de calificación de leads en CRM</button>
-              <button type="button" class="quick-prompt-chip" data-prompt-idx="2" data-i18n="studio.chat.p3">¿Cómo desplegar Lumio en Docker con modelos locales?</button>
+              <button type="button" class="quick-prompt-chip" data-prompt-idx="0">What is the response SLA for enterprise plans?</button>
+              <button type="button" class="quick-prompt-chip" data-prompt-idx="1">Summarize the CRM lead qualification flow</button>
+              <button type="button" class="quick-prompt-chip" data-prompt-idx="2">How do I deploy Lumio on Docker with local LLMs?</button>
             </div>
 
             <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
 
             <form class="chat-composer" id="chat-composer">
-              <input type="text" id="chat-input" class="studio-input" placeholder="Escribe un mensaje para probar el agente con RAG..." autocomplete="off" />
+              <input type="text" id="chat-input" class="studio-input" placeholder="Type a message to test the RAG-grounded agent..." autocomplete="off" />
               <button type="submit" class="btn btn--primary" id="chat-send-btn">
-                <span data-i18n="studio.chat.send">Enviar</span>
+                <span>Send</span>
                 <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="m22 2-7 20-4-9-9-4Z"></path>
                   <path d="M22 2 11 13"></path>
@@ -1160,8 +1125,8 @@
         <div class="studio-view" data-studio-view="knowledge">
           <div class="wf-header">
             <div>
-              <h2 class="wf-header__title" data-i18n="studio.rag.title">Bases de Conocimiento (RAG)</h2>
-              <p class="wf-header__sub" data-i18n="studio.rag.sub">Índices vectoriales híbridos sincronizados y listos para citación exacta.</p>
+              <h2 class="wf-header__title">Knowledge Bases (RAG)</h2>
+              <p class="wf-header__sub">Synchronized hybrid vector indexes ready for verifiable source citations.</p>
             </div>
           </div>
 
@@ -1171,8 +1136,8 @@
                 <span class="rag-badge">INDEXED · READY</span>
                 <span class="rag-chunks">1,240 chunks</span>
               </div>
-              <h3>Documentación Producto</h3>
-              <p data-i18n="studio.rag.kb1">Guías técnicas, API REST, SDKs Node/Python y despliegue Docker.</p>
+              <h3>Product Documentation</h3>
+              <p>Technical guides, REST API specs, Node/Python SDKs, and Docker deployment.</p>
               <div class="rag-card__meta"><span>text-embedding-3-large</span><span>Qdrant Hybrid</span></div>
             </article>
 
@@ -1181,8 +1146,8 @@
                 <span class="rag-badge">INDEXED · READY</span>
                 <span class="rag-chunks">860 chunks</span>
               </div>
-              <h3>Manual de Ventas</h3>
-              <p data-i18n="studio.rag.kb2">Playbooks comerciales, manejo de objeciones, precios y propuestas B2B.</p>
+              <h3>Sales Playbook</h3>
+              <p>Commercial playbooks, objection handling, pricing tiers, and B2B proposals.</p>
               <div class="rag-card__meta"><span>text-embedding-3-large</span><span>BM25 + Rerank</span></div>
             </article>
 
@@ -1191,17 +1156,17 @@
                 <span class="rag-badge">INDEXED · READY</span>
                 <span class="rag-chunks">512 chunks</span>
               </div>
-              <h3>Políticas de Soporte</h3>
-              <p data-i18n="studio.rag.kb3">Acuerdos SLA, escalamiento de tickets, reembolsos y seguridad RBAC.</p>
+              <h3>Support Policies</h3>
+              <p>SLA agreements, ticket escalation workflows, refunds, and RBAC security.</p>
               <div class="rag-card__meta"><span>text-embedding-3-large</span><span>Citations ON</span></div>
             </article>
           </div>
 
           <div class="rag-tester">
-            <h3 data-i18n="studio.rag.testTitle">Prueba de Recuperación Híbrida (Retrieval Test)</h3>
+            <h3>Hybrid Retrieval Test</h3>
             <form class="rag-tester__form" id="rag-test-form">
-              <input type="text" id="rag-test-input" class="studio-input" value="política SLA soporte empresarial 99.9%" aria-label="Consulta de prueba RAG" />
-              <button type="submit" class="btn btn--primary btn--sm" data-i18n="studio.rag.testBtn">Probar Búsqueda</button>
+              <input type="text" id="rag-test-input" class="studio-input" value="enterprise support SLA 99.9% uptime policy" aria-label="RAG test query" />
+              <button type="submit" class="btn btn--primary btn--sm">Test Retrieval</button>
             </form>
             <div class="rag-results" id="rag-test-results"></div>
           </div>
@@ -1211,8 +1176,8 @@
         <div class="studio-view" data-studio-view="logs">
           <div class="wf-header">
             <div>
-              <h2 class="wf-header__title" data-i18n="studio.logs.title">LLMOps — Trazas de Ejecución en Vivo</h2>
-              <p class="wf-header__sub" data-i18n="studio.logs.sub">Cada ejecución en Workflow Canvas o Chatflow Sandbox se registra automáticamente aquí.</p>
+              <h2 class="wf-header__title">LLMOps — Live Execution Traces</h2>
+              <p class="wf-header__sub">Every run from Workflow Canvas or Chatflow Sandbox is logged automatically here.</p>
             </div>
           </div>
 
@@ -1220,12 +1185,13 @@
             <table class="logs-table">
               <thead>
                 <tr>
-                  <th data-i18n="studio.logs.colTime">Timestamp</th>
-                  <th data-i18n="studio.logs.colApp">App</th>
-                  <th data-i18n="studio.logs.colModel">Modelo</th>
-                  <th data-i18n="studio.logs.colLatency">Latencia</th>
-                  <th data-i18n="studio.logs.colTokens">Tokens</th>
-                  <th data-i18n="studio.logs.colStatus">Estado</th>
+                  <th>Timestamp</th>
+                  <th>App</th>
+                  <th>Execution Summary</th>
+                  <th>Model</th>
+                  <th>Latency</th>
+                  <th>Tokens</th>
+                  <th>Status</th>
                 </tr>
               </thead>
               <tbody id="studio-logs-tbody"></tbody>
@@ -1237,12 +1203,12 @@
   </section>
 
   <!-- Quick Create New App Modal -->
-  <div class="studio-modal" id="new-app-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Crear nueva aplicación">
+  <div class="studio-modal" id="new-app-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Create new application">
     <div class="studio-modal__backdrop" id="new-app-backdrop"></div>
     <div class="studio-modal__panel">
       <div class="studio-modal__head">
-        <h3 data-i18n="studio.modal.title">Crear Nueva App en Lumio</h3>
-        <button type="button" class="control-pill control-pill--icon" id="new-app-close" aria-label="Cerrar">
+        <h3>Create New Lumio App</h3>
+        <button type="button" class="control-pill control-pill--icon" id="new-app-close" aria-label="Close">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 6 6 18"></path>
             <path d="m6 6 12 12"></path>
@@ -1251,11 +1217,11 @@
       </div>
       <form id="new-app-form" class="studio-modal__form">
         <div class="wf-field">
-          <label for="new-app-name" data-i18n="studio.modal.name">Nombre de la App</label>
-          <input type="text" id="new-app-name" class="studio-input" required placeholder="Ej. Asistente de Cobranza IA" />
+          <label for="new-app-name">App Name</label>
+          <input type="text" id="new-app-name" class="studio-input" required placeholder="e.g. Revenue Operations Assistant" />
         </div>
         <div class="wf-field">
-          <label for="new-app-type" data-i18n="studio.modal.type">Tipo de Motor</label>
+          <label for="new-app-type">Engine Type</label>
           <select id="new-app-type" class="studio-input">
             <option value="Workflow">Workflow</option>
             <option value="Chatflow">Chatflow</option>
@@ -1264,21 +1230,21 @@
           </select>
         </div>
         <div class="wf-field">
-          <label for="new-app-desc" data-i18n="studio.modal.desc">Descripción</label>
-          <input type="text" id="new-app-desc" class="studio-input" required placeholder="Automatización conectada a CRM y base RAG" />
+          <label for="new-app-desc">Description</label>
+          <input type="text" id="new-app-desc" class="studio-input" required placeholder="Automated workflow connected to CRM and RAG knowledge" />
         </div>
-        <button type="submit" class="btn btn--primary btn--full" data-i18n="studio.modal.submit">Crear y Abrir</button>
+        <button type="submit" class="btn btn--primary btn--full">Create &amp; Open</button>
       </form>
     </div>
   </div>
 
   <!-- HD Lightbox Modal -->
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Vista ampliada">
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Expanded view">
     <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
     <div class="lightbox__content">
       <div class="lightbox__bar">
         <span class="lightbox__title" id="lightbox-title">Lumio Workflow Studio</span>
-        <button type="button" class="control-pill control-pill--icon" id="lightbox-close" aria-label="Cerrar vista ampliada">
+        <button type="button" class="control-pill control-pill--icon" id="lightbox-close" aria-label="Close expanded view">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 6 6 18"></path>
             <path d="m6 6 12 12"></path>
