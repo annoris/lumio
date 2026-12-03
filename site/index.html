@@ -67,6 +67,16 @@
       </nav>
 
       <div class="navbar__actions">
+        <button type="button" class="btn-solana navbar__solana" data-open-solana aria-label="Support Lumio with Solana">
+          <span class="btn-solana__dot" aria-hidden="true"></span>
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 3h12l4 6-10 13L2 9Z"></path>
+            <path d="M11 3 8 9l4 13 4-13-3-6"></path>
+            <path d="M2 9h20"></path>
+          </svg>
+          <span>Support · SOL</span>
+        </button>
+
         <button type="button" class="control-pill control-pill--icon" id="theme-toggle" aria-label="Toggle light or dark theme" title="Dark / Light">
           <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
@@ -129,6 +139,15 @@
         <a href="#arquitectura" class="mobile-drawer__link">Architecture</a>
       </nav>
       <div class="mobile-drawer__footer">
+        <button type="button" class="btn-solana btn--full mobile-drawer__solana" data-open-solana>
+          <span class="btn-solana__dot" aria-hidden="true"></span>
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 3h12l4 6-10 13L2 9Z"></path>
+            <path d="M11 3 8 9l4 13 4-13-3-6"></path>
+            <path d="M2 9h20"></path>
+          </svg>
+          <span>Support · SOL</span>
+        </button>
         <button type="button" class="btn btn--primary btn--full mobile-drawer__cta" data-open-studio>
           <span>Launch Studio</span>
           <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -862,6 +881,15 @@
       </nav>
 
       <div class="studio-sidebar__foot">
+        <button type="button" class="btn-solana btn--full studio-sidebar__solana" data-open-solana>
+          <span class="btn-solana__dot" aria-hidden="true"></span>
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 3h12l4 6-10 13L2 9Z"></path>
+            <path d="M11 3 8 9l4 13 4-13-3-6"></path>
+            <path d="M2 9h20"></path>
+          </svg>
+          <span>Support · SOL</span>
+        </button>
         <div class="workspace-pill">
           <span class="pulse-dot"></span>
           <div class="workspace-pill__text">
@@ -900,6 +928,16 @@
         </div>
 
         <div class="studio-topbar__right">
+          <button type="button" class="btn-solana btn-solana--compact studio-topbar__solana" data-open-solana aria-label="Support Lumio with Solana">
+            <span class="btn-solana__dot" aria-hidden="true"></span>
+            <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 3h12l4 6-10 13L2 9Z"></path>
+              <path d="M11 3 8 9l4 13 4-13-3-6"></path>
+              <path d="M2 9h20"></path>
+            </svg>
+            <span>Support · SOL</span>
+          </button>
+
           <button type="button" class="control-pill control-pill--icon" id="studio-theme-toggle" aria-label="Toggle light or dark theme">
             <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"></circle>
@@ -1235,6 +1273,162 @@
         </div>
         <button type="submit" class="btn btn--primary btn--full">Create &amp; Open</button>
       </form>
+    </div>
+  </div>
+
+  <!-- ==================== SOLANA SPONSORSHIP & VERIFICATION MODAL ==================== -->
+  <div class="solana-modal" id="solana-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="solana-modal-title">
+    <div class="solana-modal__backdrop" id="solana-modal-backdrop"></div>
+    <div class="solana-modal__panel">
+      <button type="button" class="control-pill control-pill--icon solana-modal__close" id="solana-modal-close" aria-label="Close Solana Sponsorship modal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+
+      <div class="solana-modal__grid">
+        <!-- Left Column: Network Badge + Scannable QR Card -->
+        <div class="solana-modal__left">
+          <div class="solana-network-pill">
+            <span class="pulse-dot"></span>
+            <span>SOLANA MAINNET · SOL / USDC</span>
+          </div>
+
+          <div class="solana-qr-card">
+            <div class="solana-qr-card__frame">
+              <img
+                src="./logo/solana-qr.svg"
+                alt="Solana Pay QR Code for 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm"
+                id="solana-qr-img"
+                width="216"
+                height="216"
+                decoding="async"
+              />
+            </div>
+            <div class="solana-qr-card__caption">
+              <span>SOLANA PAY</span>
+              <code>3HvUMC...fdzvBdm</code>
+            </div>
+          </div>
+
+          <p class="solana-modal__helper">
+            Scan with Phantom, Solflare, Backpack, or any Solana Pay wallet
+          </p>
+        </div>
+
+        <!-- Right Column: Wallet Details + Primary Actions + 3-Step Verification -->
+        <div class="solana-modal__right">
+          <span class="solana-modal__eyebrow">WEB3 SPONSORSHIP &amp; OPEN-SOURCE ACCESS</span>
+          <h2 class="solana-modal__title" id="solana-modal-title">SUPPORT LUMIO WITH SOLANA</h2>
+          <p class="solana-modal__subtitle">
+            Sponsor the open-source Lumio AI Orchestration Studio or unlock priority access via the Solana Network (SOL or USDC).
+          </p>
+
+          <!-- Official Verified Wallet Box -->
+          <div class="solana-address-box">
+            <div class="solana-address-box__top">
+              <span class="solana-address-box__label">OFFICIAL SOLANA WALLET</span>
+              <span class="solana-verified-badge">
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>VERIFIED</span>
+              </span>
+            </div>
+            <div class="solana-address-box__row">
+              <code class="solana-address-box__code" id="solana-wallet-address">3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm</code>
+              <button type="button" class="btn btn--ghost btn--sm solana-copy-btn" id="solana-copy-btn">
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                <span id="solana-copy-label">COPY ADDRESS</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Primary Wallet & Solscan Actions -->
+          <div class="solana-actions">
+            <a href="solana:3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm" class="btn btn--primary solana-actions__btn" id="solana-pay-link">
+              <span>OPEN IN SOLANA WALLET</span>
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a
+              href="https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost solana-actions__btn"
+              id="solana-solscan-link"
+            >
+              <span>VERIFY ON SOLSCAN</span>
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path>
+              </svg>
+            </a>
+          </div>
+
+          <!-- 3-Step Contribution Verification -->
+          <div class="solana-verify">
+            <h3 class="solana-verify__title">How to Verify Your Contribution</h3>
+            <ol class="solana-steps">
+              <li>
+                <span class="solana-step__num">01</span>
+                <div>
+                  <strong>Send SOL or USDC</strong>
+                  <span>Transfer your contribution to the verified Solana wallet address above.</span>
+                </div>
+              </li>
+              <li>
+                <span class="solana-step__num">02</span>
+                <div>
+                  <strong>Copy Transaction Signature</strong>
+                  <span>Copy your Solana Tx Hash (or Solscan link) from your wallet activity as on-chain proof.</span>
+                </div>
+              </li>
+              <li>
+                <span class="solana-step__num">03</span>
+                <div>
+                  <strong>Submit Proof for Verification</strong>
+                  <span>Enter your details below to open a pre-filled on-chain verification ticket on GitHub.</span>
+                </div>
+              </li>
+            </ol>
+
+            <form class="solana-proof-form" id="solana-proof-form">
+              <div class="solana-proof-form__inputs">
+                <input
+                  type="text"
+                  id="solana-github-handle"
+                  class="studio-input solana-input"
+                  placeholder="GitHub Username (optional, e.g. @alexdev)"
+                  aria-label="GitHub Username (optional)"
+                />
+                <input
+                  type="text"
+                  id="solana-tx-input"
+                  class="studio-input solana-input"
+                  required
+                  placeholder="Solana Tx Signature or Solscan URL *"
+                  aria-label="Solana Transaction Signature or Solscan URL"
+                />
+              </div>
+              <button type="submit" class="btn btn--primary btn--full solana-proof-submit" id="solana-proof-submit">
+                <span>Submit Contribution Proof</span>
+                <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+              <div class="solana-proof-status" id="solana-proof-status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 

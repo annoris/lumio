@@ -1466,6 +1466,10 @@
 
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') {
+        const solModal = document.getElementById('solana-modal');
+        if (solModal && solModal.classList.contains('is-open')) {
+          return;
+        }
         if (newAppModal && newAppModal.classList.contains('is-open')) {
           setNewAppModal(false);
         } else if (studioState.isOpen) {
@@ -1484,6 +1488,163 @@
     }
   }
 
+  /* ==================== 10. SOLANA SPONSORSHIP & VERIFICATION MODAL ==================== */
+  function initSolanaModal() {
+    const modal = document.getElementById('solana-modal');
+    if (!modal) return;
+
+    const WALLET_ADDRESS = '3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm';
+    const closeBtn = document.getElementById('solana-modal-close');
+    const backdrop = document.getElementById('solana-modal-backdrop');
+    const copyBtn = document.getElementById('solana-copy-btn');
+    const copyLabel = document.getElementById('solana-copy-label');
+    const proofForm = document.getElementById('solana-proof-form');
+    const ghInput = document.getElementById('solana-github-handle');
+    const txInput = document.getElementById('solana-tx-input');
+    const statusEl = document.getElementById('solana-proof-status');
+
+    function openModal() {
+      // Close mobile drawers if open
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      if (mobileDrawer && mobileDrawer.classList.contains('is-open')) {
+        mobileDrawer.classList.remove('is-open');
+        mobileDrawer.setAttribute('aria-hidden', 'true');
+        if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+      const studioEl = document.getElementById('lumio-studio');
+      if (studioEl) studioEl.classList.remove('is-sidebar-open');
+
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('is-locked');
+    }
+
+    function closeModal() {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      const studioEl = document.getElementById('lumio-studio');
+      if (!studioEl || !studioEl.classList.contains('is-open')) {
+        document.body.classList.remove('is-locked');
+      }
+    }
+
+    document.querySelectorAll('[data-open-solana]').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        openModal();
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (backdrop) backdrop.addEventListener('click', closeModal);
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+        closeModal();
+      }
+    });
+
+    // Copy Address with clipboard fallback
+    let copyTimer = null;
+    function showCopied() {
+      if (copyBtn) copyBtn.classList.add('is-copied');
+      if (copyLabel) copyLabel.textContent = 'COPIED ✓';
+      if (copyTimer) clearTimeout(copyTimer);
+      copyTimer = setTimeout(function () {
+        if (copyBtn) copyBtn.classList.remove('is-copied');
+        if (copyLabel) copyLabel.textContent = 'COPY ADDRESS';
+      }, 2200);
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard
+            .writeText(WALLET_ADDRESS)
+            .then(showCopied)
+            .catch(function () {
+              fallbackCopy(WALLET_ADDRESS);
+              showCopied();
+            });
+        } else {
+          fallbackCopy(WALLET_ADDRESS);
+          showCopied();
+        }
+      });
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+      } catch (_) {
+        // Ignore clipboard restrictions
+      }
+      document.body.removeChild(ta);
+    }
+
+    // 3-Step Contribution Proof -> Pre-filled GitHub Issue
+    if (proofForm) {
+      proofForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const rawTx = txInput ? txInput.value.trim() : '';
+        if (!rawTx) return;
+
+        const rawHandle = ghInput ? ghInput.value.trim() : '';
+        const cleanHandle = rawHandle ? (rawHandle.startsWith('@') ? rawHandle : '@' + rawHandle) : 'Not provided';
+
+        // Extract clean Solana Tx signature if user pasted a full Solscan URL
+        let signature = rawTx;
+        const txMatch = rawTx.match(/solscan\.io\/tx\/([A-Za-z0-9]+)/i);
+        if (txMatch && txMatch[1]) {
+          signature = txMatch[1];
+        } else {
+          signature = rawTx.replace(/^https?:\/\/[^/]+\//i, '').split(/[?#]/)[0].trim() || rawTx;
+        }
+
+        const solscanTxUrl = 'https://solscan.io/tx/' + encodeURIComponent(signature);
+        const issueTitle = 'Solana Sponsorship Verification — ' + (rawHandle ? cleanHandle : signature.slice(0, 10) + '...');
+        const issueBody = [
+          '### Lumio Solana Contribution Proof',
+          '',
+          '- **GitHub Username:** ' + cleanHandle,
+          '- **Official Lumio Wallet:** `' + WALLET_ADDRESS + '`',
+          '- **Transaction Signature:** `' + signature + '`',
+          '- **On-Chain Solscan Verification:** ' + solscanTxUrl,
+          '',
+          '_Submitted via Lumio Studio Solana Sponsorship Modal._'
+        ].join('\n');
+
+        const issueUrl =
+          'https://github.com/annoris/lumio/issues/new?title=' +
+          encodeURIComponent(issueTitle) +
+          '&body=' +
+          encodeURIComponent(issueBody);
+
+        proofForm.dataset.lastIssueUrl = issueUrl;
+        if (statusEl) {
+          statusEl.innerHTML =
+            'Verification ticket prepared — <a href="' +
+            issueUrl +
+            '" target="_blank" rel="noopener noreferrer">Open GitHub Issue ↗</a>';
+        }
+
+        try {
+          window.open(issueUrl, '_blank', 'noopener,noreferrer');
+        } catch (_) {
+          // Popup blocked; direct link is rendered above
+        }
+      });
+    }
+  }
+
   /* ==================== BOOTSTRAP ==================== */
   document.addEventListener('DOMContentLoaded', function () {
     initPreloader();
@@ -1496,5 +1657,6 @@
     initPipelineSimulator();
     initRevealsAndSpotlight();
     initStudioDashboard();
+    initSolanaModal();
   });
 })();
